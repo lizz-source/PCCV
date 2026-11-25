@@ -1,0 +1,70 @@
+[
+  {
+    "file": "revision/src/ablation.py",
+    "sha256": "5f02385a8acd8e681ce2a7c7a1bc53f060ff36a0595abd1a0b18f7ee095d2766"
+  },
+  {
+    "file": "revision/src/audits.py",
+    "sha256": "1251b86de5f1fa7289e24708e46b43c5f4c6ba5f97dc5892701ef998de1ff129"
+  },
+  {
+    "file": "revision/src/balanced_contexts.py",
+    "sha256": "687cb0fd517d1efc0a29e3a359e6fccc290cea8c213fb3af2c9c28230ea16d05"
+  },
+  {
+    "file": "revision/src/compare.py",
+    "sha256": "b0fc6234273fb25681bf28f9cbd36b9b909e687032b22e78b4bc004d97d5e23f"
+  },
+  {
+    "file": "revision/src/compare_full.py",
+    "sha256": "961d0ef9318e04bde6fdae7bb57510064003cb0a01e7c74fa22a3916f6db86eb"
+  },
+  {
+    "file": "revision/src/compute_benchmarks.py",
+    "sha256": "9f62c3c3629cd93e2a101f2c2e67ee110843b540b26740400d1ab8e29df5db3b"
+  },
+  {
+    "file": "revision/src/cubic_structure.py",
+    "sha256": "18328c887c045aca5fb9bce606b61fb9ddfda751bd8287f7e3451fabf73868a7"
+  },
+  {
+    "file": "revision/src/estimators.py",
+    "sha256": "34d6db2f7cd7e5b548bbdbdcf1ffbbba631bb5f788a65c817b5e2595d6efc3a5"
+  },
+  {
+    "file": "revision/src/holdout_explanations.py",
+    "sha256": "d9bdeab533ae37b5e83412223bc56c34c36974f98ebefa91d186f000acf41c31"
+  },
+  {
+    "file": "revision/src/make_figures.py",
+    "sha256": "94ccd106516efa5547bf3fc323f45e2f1cdc833027ce9df29bce4131c7ca39a4"
+  },
+  {
+    "file": "revision/src/matched_stability.py",
+    "sha256": "1fa6e60a7fc4c877061d1101d63789fdf1e60b13a1c42e665cafffebb0f617f0"
+  },
+  {
+    "file": "revision/src/poly_rank_audit.py",
+    "sha256": "82c4965a363ba69aa97f3c2eeac5b502f8c5c94e5a9d8bd3772e6dcfc62f3d5a"
+  },
+  {
+    "file": "revision/src/real_references.py",
+    "sha256": "837ec56eef7d7ba63a02c2cd9201974296e3ac9f09685270729b428e124040cd"
+  },
+  {
+    "file": "revision/src/replay_and_nulls.py",
+    "sha256": "627eb24d6d712e3520a7b0b41cba9cc45a86dfb50ca13b95f607416219cebb83"
+  },
+  {
+    "file": "revision/src/summarize.py",
+    "sha256": "9a3c06f7be623e1101bd77b525acb21c01372f98886ce99b138e4e4d808ac4d0"
+  },
+  {
+    "file": "revision/src/train_holdouts.py",
+    "sha256": "0be41b882b48f6fea6fe314822585809ca58ff38722e8f770dd6908926ab1b42"
+  },
+  {
+    "file": "revision/src/verify_evidence.py",
+    "sha256": "3b2a128e529dd54c7d160ad00c171922bb2707901f8a6ad5ca87377d139949be"
+  }
+]

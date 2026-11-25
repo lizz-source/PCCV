@@ -1,0 +1,344 @@
+{
+  "designs": [
+    {
+      "study": "LifeLinesDeep_2016",
+      "training": 1846,
+      "validation": 312,
+      "test": 499
+    },
+    {
+      "study": "ZeeviD_2015",
+      "training": 1919,
+      "validation": 347,
+      "test": 391
+    }
+  ],
+  "representation_summary": {
+    "annotation": {
+      "mean": 0.4051269713546581,
+      "std": 0.00468166599408158
+    },
+    "global_column_permutation": {
+      "mean": 0.4060825085731301,
+      "std": 0.0011115676661848238
+    },
+    "identity_random": {
+      "mean": 0.40953500329077935,
+      "std": 0.0013898964751730665
+    },
+    "row_permutation_1729": {
+      "mean": 0.41278052975448604,
+      "std": 0.002600895360342417
+    },
+    "row_permutation_2027": {
+      "mean": 0.41154182762250135,
+      "std": 0.0025643370631715187
+    }
+  },
+  "holdouts": [
+    {
+      "study": "LifeLinesDeep_2016",
+      "n_test": 499,
+      "n_subjects": 499,
+      "annotation_bc": 0.388206437737765,
+      "identity_bc": 0.3904985789665,
+      "prior_bc": 0.5382680700075608,
+      "identity_minus_annotation": 0.002292141228735,
+      "ci_low": -0.00201334859168,
+      "ci_high": 0.0064494912589121
+    },
+    {
+      "study": "ZeeviD_2015",
+      "n_test": 391,
+      "n_subjects": 391,
+      "annotation_bc": 0.4406835544673378,
+      "identity_bc": 0.4429772594548247,
+      "prior_bc": 0.5103872780783898,
+      "identity_minus_annotation": 0.0022937049874869,
+      "ci_low": -0.0046465938248673,
+      "ci_high": 0.0090344347869572
+    }
+  ],
+  "reference": {
+    "n_carriers": 85.5,
+    "independent_1024_vs_1024_nl1": 0.02540296044525295,
+    "independent_1024_rank_rho": 0.9986240782525029,
+    "first_512_pair_disagreement": 0.03524886395487965
+  },
+  "speed": {
+    "richness": 89.0,
+    "absent": 1001.0,
+    "dense_seconds": 0.03067875001579515,
+    "compressed_seconds": 0.00129934999858955,
+    "speedup": 23.301711232407335,
+    "max_probability_error": 3.129243850708008e-07
+  },
+  "null_max": 2.4255447252363317e-08,
+  "memory": [
+    {
+      "sample": 679,
+      "mode": "dense",
+      "richness": 5,
+      "before_working_mib": 253.52734375,
+      "after_working_mib": 304.59375,
+      "peak_working_mib": 349.140625
+    },
+    {
+      "sample": 679,
+      "mode": "compressed",
+      "richness": 5,
+      "before_working_mib": 252.81640625,
+      "after_working_mib": 254.375,
+      "peak_working_mib": 348.94140625
+    },
+    {
+      "sample": 2797,
+      "mode": "dense",
+      "richness": 89,
+      "before_working_mib": 251.7578125,
+      "after_working_mib": 302.73046875,
+      "peak_working_mib": 349.2109375
+    },
+    {
+      "sample": 2797,
+      "mode": "compressed",
+      "richness": 89,
+      "before_working_mib": 252.6171875,
+      "after_working_mib": 254.82421875,
+      "peak_working_mib": 348.91796875
+    },
+    {
+      "sample": 1728,
+      "mode": "dense",
+      "richness": 172,
+      "before_working_mib": 252.1875,
+      "after_working_mib": 303.51953125,
+      "peak_working_mib": 349.23046875
+    },
+    {
+      "sample": 1728,
+      "mode": "compressed",
+      "richness": 172,
+      "before_working_mib": 255.6171875,
+      "after_working_mib": 258.96484375,
+      "peak_working_mib": 349.296875
+    }
+  ],
+  "allocation_exact": {
+    "8": 1.2750526651284564,
+    "12": 1.2218559441131316,
+    "14": 1.2636075340454729
+  },
+  "allocation_full": 1.2812630095892399,
+  "actual_cost_medians": [
+    {
+      "sample_id": "GupDM_HAK",
+      "mode": "compressed",
+      "method": "mc",
+      "seconds": 0.7262378999730572,
+      "query_rows": 1536
+    },
+    {
+      "sample_id": "GupDM_HAK",
+      "mode": "compressed",
+      "method": "pccv",
+      "seconds": 0.663985799998045,
+      "query_rows": 1447
+    },
+    {
+      "sample_id": "GupDM_HAK",
+      "mode": "dense",
+      "method": "mc",
+      "seconds": 49.074997999938205,
+      "query_rows": 1536
+    },
+    {
+      "sample_id": "GupDM_HAK",
+      "mode": "dense",
+      "method": "pccv",
+      "seconds": 43.12441230006516,
+      "query_rows": 1447
+    },
+    {
+      "sample_id": "HD-23",
+      "mode": "compressed",
+      "method": "mc",
+      "seconds": 2.504714100039564,
+      "query_rows": 2976
+    },
+    {
+      "sample_id": "HD-23",
+      "mode": "compressed",
+      "method": "pccv",
+      "seconds": 2.5104237999767065,
+      "query_rows": 2797
+    },
+    {
+      "sample_id": "HD-23",
+      "mode": "dense",
+      "method": "mc",
+      "seconds": 88.82853129995055,
+      "query_rows": 2976
+    },
+    {
+      "sample_id": "HD-23",
+      "mode": "dense",
+      "method": "pccv",
+      "seconds": 81.4711202000035,
+      "query_rows": 2797
+    },
+    {
+      "sample_id": "HD-37",
+      "mode": "compressed",
+      "method": "mc",
+      "seconds": 4.250246500014328,
+      "query_rows": 3968
+    },
+    {
+      "sample_id": "HD-37",
+      "mode": "compressed",
+      "method": "pccv",
+      "seconds": 4.041329800034873,
+      "query_rows": 3727
+    },
+    {
+      "sample_id": "HD-37",
+      "mode": "dense",
+      "method": "mc",
+      "seconds": 116.80368279991671,
+      "query_rows": 3968
+    },
+    {
+      "sample_id": "HD-37",
+      "mode": "dense",
+      "method": "pccv",
+      "seconds": 107.33908900001552,
+      "query_rows": 3727
+    }
+  ],
+  "matched": [
+    {
+      "m": "12",
+      "scope": "all18",
+      "n_contexts": 18,
+      "mc_mean": 0.0879719503039773,
+      "pccv_mean": 0.0774366047493647,
+      "mean_paired_difference": -0.0105353455546125,
+      "ci_low": -0.0156158822751977,
+      "ci_high": -0.0055904902685107
+    },
+    {
+      "m": "12",
+      "scope": "verified15",
+      "n_contexts": 15,
+      "mc_mean": 0.0876020609502772,
+      "pccv_mean": 0.0763874780230575,
+      "mean_paired_difference": -0.0112145829272197,
+      "ci_low": -0.0169607345291066,
+      "ci_high": -0.0054095513709551
+    },
+    {
+      "m": "14",
+      "scope": "all18",
+      "n_contexts": 18,
+      "mc_mean": 0.0897030626587084,
+      "pccv_mean": 0.0838685848462584,
+      "mean_paired_difference": -0.00583447781245,
+      "ci_low": -0.0091227120719559,
+      "ci_high": -0.0027936883309362
+    },
+    {
+      "m": "14",
+      "scope": "verified15",
+      "n_contexts": 15,
+      "mc_mean": 0.0887387315471057,
+      "pccv_mean": 0.0824373597243919,
+      "mean_paired_difference": -0.0063013718227138,
+      "ci_low": -0.0100672298228476,
+      "ci_high": -0.0027108085342246
+    },
+    {
+      "m": "8",
+      "scope": "all18",
+      "n_contexts": 18,
+      "mc_mean": 0.0692713891294252,
+      "pccv_mean": 0.0571079773050792,
+      "mean_paired_difference": -0.0121634118243459,
+      "ci_low": -0.0178929534633932,
+      "ci_high": -0.0068077958803235
+    },
+    {
+      "m": "8",
+      "scope": "verified15",
+      "n_contexts": 15,
+      "mc_mean": 0.0690922748214253,
+      "pccv_mean": 0.0576708633685004,
+      "mean_paired_difference": -0.0114214114529249,
+      "ci_low": -0.0179553742608333,
+      "ci_high": -0.005236722770204
+    },
+    {
+      "m": "full",
+      "scope": "all18",
+      "n_contexts": 18,
+      "mc_mean": 0.1301375527650322,
+      "pccv_mean": 0.1344688599946155,
+      "mean_paired_difference": 0.0043313072295832,
+      "ci_low": 0.0015668997965722,
+      "ci_high": 0.0070781729243996
+    },
+    {
+      "m": "full",
+      "scope": "verified15",
+      "n_contexts": 15,
+      "mc_mean": 0.1334054034081748,
+      "pccv_mean": 0.1377019359254604,
+      "mean_paired_difference": 0.0042965325172855,
+      "ci_low": 0.0012539933236633,
+      "ci_high": 0.007300502725448
+    }
+  ],
+  "structure_max": {
+    "game_seed": 110.0,
+    "rep": 9.0,
+    "beta_cubic": 1.2775674289468149,
+    "max_centered_proxy_identity_error": 4.150325916274511e-16,
+    "max_estimator_reduction_error": 1.6913553890773872e-16,
+    "clipped_folds": 2.0
+  },
+  "source_sha256": {
+    "revision_20261123\\out\\holdout_exact12_estimates.csv": "e496cca57e865278215c923c767d2049435c88cf3f7ad24a8f1aa3bace34cdd1",
+    "revision_20261123\\reused_evidence\\models\\species_identity_random_seed11_test.csv": "256d89f51abee031333dfcfb75b9eed66cb742fca4c9e6c02d7d9089d7577bc5",
+    "revision_20261123\\reused_evidence\\models\\species_identity_random_seed22_test.csv": "6ba682abd542e1b6fec851573f206a41925170f5bcb6e4a2ab3648fae703ea0c",
+    "revision_20261123\\reused_evidence\\models\\species_identity_random_seed33_test.csv": "85535d5d07a2e59c6323fca19c2a940f13cec82956e9e816dd58a21ef4943b2d",
+    "revision_20261123\\reused_evidence\\models\\row_permuted_b_seed11_test.csv": "1467bdd94d680f3a55572334368e65bfe14012638a253fc1805b63cd4f817403",
+    "revision_20261123\\reused_evidence\\models\\row_permuted_b_seed22_test.csv": "73dc99a0e9d413183387c333ef12091ef0cc6e498855e08a6c9292342d734443",
+    "revision_20261123\\reused_evidence\\models\\row_permuted_b_seed33_test.csv": "f5bf067b4d777f6ce2d70b78e14347e4eacdf1d49cc89a5f4f77662db8bcfa7b",
+    "revision_20261123\\out\\holdouts\\LifeLinesDeep_2016\\annotation_test.csv": "46dc050039f5bef178026aefb134f138dd463a08bd3f30c97ffeacbc0dd23523",
+    "revision_20261123\\out\\holdouts\\LifeLinesDeep_2016\\identity_random_test.csv": "427bd136cc858c2bb83d6334ee7b78b7eaae3dd225ed7f225925c419b8a0fd2b",
+    "revision_20261123\\out\\holdouts\\ZeeviD_2015\\annotation_test.csv": "164eb33b1f2d026f99110ce4fe498ef9a8bba7ed953fd770b4a871b12da1af1b",
+    "revision_20261123\\out\\holdouts\\ZeeviD_2015\\identity_random_test.csv": "7642d9fd68c7179b46d56a1232a02f5d3de2c5b5dfb85c5bf6826c7829bb70a0",
+    "代码仓库\\results\\cv_matched_budget_evaluation.csv": "140a677f0f7b3fb5c98c73b877524691569f5c5a618e6c631ba768a7db500e54",
+    "revision_20261123\\out\\comparison_summary.csv": "234af8919feff86a29af106a27dff382379402ab953988e80d841a25985a693c",
+    "revision_20261123\\out\\exact_direct_clustered_summary.csv": "12ddb53a2a6f797a51ef8677186b1bc866b832b33aed00591f6b426488e23293",
+    "revision_20261123\\out\\full_clustered_summary.csv": "f9db29c81cff5c9d02b60e60efa3f3d97ef4af1c9896969c278e000dcc450831",
+    "revision_20261123\\frozen_submission\\inputs\\species_abundance.csv": "1aeb7f6363abc0d957182a1ef436e03cea8b7b84b19350355b48a7a7d3e94821",
+    "revision_20261123\\frozen_submission\\inputs\\species_function_matrix_filtered.csv": "d933c49ceaf529c2ab0ce1d7c926b4b4772f396e1a446d95dd1305d0378a22dd",
+    "revision_20261123\\out\\actual_cost_2x2.csv": "6be05dd2961ace8d3cb7abe04850ceaadc69c8e938325b71ed6413315a745000",
+    "revision_20261123\\out\\full_recent_summary.csv": "df3d69667ab2ee928459eb0c805d701003475471dab45cf50628d9ea1f8ab0a2",
+    "revision_20261123\\out\\serial_recent_method_costs.csv": "60618803a2b96c14b7a72fff60b37ffae73c03295655a85db17ab54f701394f1",
+    "revision_20261123\\out\\comparison_case_means.csv": "5e644076a39fe0a3a1af142d6c6a4f3cfb033f16c2e0d8ecfdc71feb49f9781c",
+    "revision_20261123\\out\\baseline_stability_reused.csv": "4e571e60df72cd406240f337d4e0c95f9c88beef706cd0e0cf86362175578f0d",
+    "revision_20261123\\out\\baseline_magnitudes.csv": "375b96f2af9d7ff4fdd07470c72b14e92285c00457842a5109d3946192acbad0",
+    "revision_20261123\\out\\ablation_summary.csv": "f194a7dcd28330ad5d3dc6234fd28eeb6cc8c4248bd4ce93ce70657d4c8dd2bb",
+    "revision_20261123\\out\\exact_case_manifest.csv": "e69e888928037ef3467762824c580e49a8dd819acfccc25c072016e2538f7e12",
+    "revision_20261123\\out\\representation_seed_results.csv": "553c2dd0741301547dec3290a75d63bc053dfa13c5c8ee6c51447d0680c8c4b3",
+    "revision_20261123\\out\\holdout_prediction_summary.csv": "4dd73157521278956aad127f50d370bd5dc6bd1d32cd57d69ae598ec0e853878",
+    "revision_20261123\\out\\full_reference_convergence.csv": "fb6f435c5bcbceb0e96ec706aa9be3e5ee3c6d8a0d14bd6847f132367d55f5d2",
+    "revision_20261123\\out\\compression_60_current.csv": "7dd7fcd7e1c4d4972e2122d46059d0d0b86f39d5405034fe55ebbec2d0fb46af",
+    "revision_20261123\\out\\null_players.csv": "a907878996139a56f9e854a02c3fe5f1b7e20407f70b276a045ac5b9eca2c143",
+    "revision_20261123\\out\\isolated_memory.csv": "d82119a196780a41b379c74cd76da814aa4c2e78b11f376df21759857a0906b3",
+    "revision_20261123\\out\\matched_context_summary.csv": "dad61bacf3f6ff736241d58e98807378fb717f837a8e3f3b12f0a28a1b100dfc",
+    "revision_20261123\\out\\cubic_control_structure_checks.csv": "b756999f71f09d56d1e47f8dac93ba458b444614d16f16f288dd0a6e3fb2ab3e"
+  }
+}

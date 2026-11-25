@@ -1,0 +1,20 @@
+﻿Design,Representation,Seed,Bray–Curtis,Jensen–Shannon
+Internal,Annotation,11,0.4105,0.1448
+Internal,Annotation,22,0.4020,0.1416
+Internal,Annotation,33,0.4029,0.1421
+Internal,Row permutation 1729,11,0.4137,0.1472
+Internal,Row permutation 1729,22,0.4148,0.1479
+Internal,Row permutation 1729,33,0.4099,0.1471
+Internal,Random identity,11,0.4080,0.1457
+Internal,Random identity,22,0.4098,0.1456
+Internal,Random identity,33,0.4108,0.1470
+Internal,Row permutation 2027,11,0.4138,0.1487
+Internal,Row permutation 2027,22,0.4088,0.1458
+Internal,Row permutation 2027,33,0.4120,0.1476
+Internal,Conditional prior,–,0.4974,0.1980
+AsnicarF_2021,Annotation,11,0.3786,0.1219
+AsnicarF_2021,Conditional prior,–,0.4183,0.1449
+LifeLinesDeep_2016,Annotation,11,0.3882,0.1349
+LifeLinesDeep_2016,Random identity,11,0.3905,0.1351
+ZeeviD_2015,Annotation,11,0.4407,0.1644
+ZeeviD_2015,Random identity,11,0.4430,0.1663

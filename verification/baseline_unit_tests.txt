@@ -1,0 +1,10 @@
+test_additive_target_and_query_accounting (test_invariants.AttributionInvariants.test_additive_target_and_query_accounting) ... ok
+test_documented_argument_domain (test_invariants.AttributionInvariants.test_documented_argument_domain) ... ok
+test_exact_subset_sum_matches_all_permutations (test_invariants.AttributionInvariants.test_exact_subset_sum_matches_all_permutations) ... ok
+test_grouping_preserves_dense_probabilities (test_invariants.AttributionInvariants.test_grouping_preserves_dense_probabilities) ... ok
+test_zero_endpoint_game_keeps_a_true_null_player (test_invariants.AttributionInvariants.test_zero_endpoint_game_keeps_a_true_null_player) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.185s
+
+OK

@@ -1,0 +1,15 @@
+{
+  "retrieved": "2026-11-23",
+  "source_tree_objects": {
+    "FFmgll/oddshap": "4fc6a47619a759dce462899580080fac67f53649",
+    "rtealwitter/regressionMSR": "1b092acb673e41d971e5657b9422eadaf3a74f8d"
+  },
+  "policy": "Author source files unmodified. Adapters and exact-enumeration fallback live in src/estimators.py. SHAP 0.50.0 resolves XGBoost 3.1 compatibility. Windows C++ extension compiled from author sources.",
+  "papers": [
+    "https://arxiv.org/abs/2310.07672",
+    "https://arxiv.org/abs/2410.01917",
+    "https://arxiv.org/abs/2506.11849",
+    "https://arxiv.org/abs/2601.18608",
+    "https://arxiv.org/abs/2602.01399"
+  ]
+}

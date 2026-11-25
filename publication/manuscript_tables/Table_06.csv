@@ -1,0 +1,5 @@
+﻿Method,Deletion AUC,Restoration AUC,Coalition MSE
+Annotation allocation,0.7039,0.4910,5.020×10-5
+Single deletion,0.9133,0.6486,1.518×10-3
+Permutation sampling,1.4267,0.1854,1.424×10-5
+PCCV,1.4280,0.1830,1.409×10-5

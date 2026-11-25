@@ -1,0 +1,9 @@
+{
+  "schematic": "Illustrative carrier scores, not empirical species identities or measured biological activities.",
+  "speedup_source": "revision/out/compression_60_current.csv",
+  "exact_games_source": "revision/out/exact: 216 eight-carrier, 51 twelve-carrier and 51 fourteen-carrier cases",
+  "complete_games_source": "revision/out/full: 18 estimated-reference audit objects",
+  "ratio": "1100:560",
+  "dpi": 600,
+  "note": "New vector summary for the major revision; no inference or fitting is performed."
+}

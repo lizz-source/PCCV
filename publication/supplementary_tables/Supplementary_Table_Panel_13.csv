@@ -1,0 +1,13 @@
+﻿Mechanism,Budget,Degree 2 paired,Degree 2 unpaired,Degree 3 paired,Degree 3 unpaired,Degree 4 paired,Degree 4 unpaired
+Heterogeneous,16,0.1091,0.1254,—,—,—,—
+Heterogeneous,32,0.0726,0.0556,0.0786,0.0551,—,—
+Heterogeneous,64,0.0396,0.0338,0.0160,0.0182,0.0160,0.0744
+Redundant,16,0.0144,0.0174,—,—,—,—
+Redundant,32,0.0104,0.0084,0.0132,0.0069,—,—
+Redundant,64,0.0051,0.0048,0.0025,0.0021,0.0025,0.0125
+Cooperative,16,0.0716,0.0708,—,—,—,—
+Cooperative,32,0.0458,0.0367,0.0438,0.0329,—,—
+Cooperative,64,0.0243,0.0190,0.0088,0.0111,0.0088,0.0350
+Compensatory,16,0.3490,0.7253,—,—,—,—
+Compensatory,32,0.2237,0.4451,0.2001,0.8876,—,—
+Compensatory,64,0.1225,0.2228,0.0501,0.2664,0.0501,0.2166

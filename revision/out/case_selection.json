@@ -1,0 +1,59 @@
+{
+  "samples": [
+    "CM.29_WGS",
+    "GupDM_HAK",
+    "EGAR00001421152_9002000001547520",
+    "MH0110",
+    "MSM9VZNH",
+    "EGAR00001420779_9002000001424962",
+    "HD-23",
+    "SAMEA7045341",
+    "SAMEA7045537",
+    "SAMEA7045170",
+    "CON-035",
+    "EGAR00001420937_9002000001463399",
+    "CRC_MR_SBJ34H_17",
+    "MH0184",
+    "HD-37",
+    "CRC_MR_SBJ68H_17",
+    "MH0116",
+    "YSZC12003_36390"
+  ],
+  "original_pathways": [
+    [
+      "ko02020",
+      "high_response"
+    ],
+    [
+      "ko05111",
+      "high_response"
+    ],
+    [
+      "ko04141",
+      "high_response"
+    ],
+    [
+      "ko00562",
+      "matched_background"
+    ],
+    [
+      "ko00780",
+      "matched_background"
+    ],
+    [
+      "ko00333",
+      "matched_background"
+    ]
+  ],
+  "hash_pathways": [
+    "ko00250",
+    "ko05206",
+    "ko00020",
+    "ko01110",
+    "ko04914",
+    "ko05134"
+  ],
+  "eligibility": "at least 14 positive-annotation present carriers in every selected sample",
+  "hash_prefix": "revision_20261123:",
+  "full_cases": "18 samples, rotating high/background/hash pathway"
+}

@@ -1,0 +1,78 @@
+{
+  "created": "2026-11-23T17:00:49.155829",
+  "purpose": "Pre-writing evidence preparation; manuscript and response letter require user confirmation.",
+  "base_manuscript": "../正式投稿文件/大修/computers-4694784.docx",
+  "controlled": {
+    "families": [
+      "heterogeneous",
+      "redundant",
+      "cooperative",
+      "compensatory"
+    ],
+    "mechanism_seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ],
+    "carriers": 12,
+    "permutation_equivalent_budgets": [
+      16,
+      32,
+      64
+    ],
+    "sampling_repetitions": 5
+  },
+  "real_exact": {
+    "communities": 18,
+    "pathways": "6 frozen original + 6 annotation-eligible hash selected",
+    "eight_carrier_cases": 216,
+    "twelve_carrier_cases": 51,
+    "fourteen_carrier_cases": 51
+  },
+  "full_game_reference": {
+    "cases": 18,
+    "selection": "one pathway per frozen test sample; alternating high-response, background, hash-selected",
+    "independent_references": 4,
+    "permutations_each": 512,
+    "low_budgets": [
+      16,
+      32,
+      64
+    ],
+    "sampling_repetitions": 5
+  },
+  "holdouts": {
+    "selection": "second and third largest verified studies by frozen metadata sample counts",
+    "models_per_study": [
+      "annotation",
+      "identity_random"
+    ],
+    "training_seed": 11,
+    "same_hyperparameters": true
+  },
+  "budget_policy": "Count all game rows including calibration and repeated endpoints; show unique rows separately. Author exact fallback when budget covers full coalition space is labeled exact. Counted wrapper checks ceiling.",
+  "statistics": "Within-game sampling repetitions summarized first. Independent mechanism games or subject/community clusters form inference units. High-budget references remain estimates.",
+  "polyshap": "Report fixed complete frontiers 2,3,4 when admissible, each paired/unpaired. No test-error-based tuning.",
+  "interpretation": "No claim of sample-specific functional activity or causality. No adaptive estimator introduced without independent validation.",
+  "reuse": "Audit and reuse saved 20261117 models, ablation, baseline and cross-seed arrays, explicitly labeled.",
+  "full_recent_comparison": {
+    "cases": 18,
+    "methods": [
+      "leverage",
+      "oddshap",
+      "regmsr_tree",
+      "regmsr_linear"
+    ],
+    "budget": 32,
+    "repetitions": 3,
+    "selection": "same already-fixed full-game reference cases; first three low-budget sampling seeds"
+  },
+  "higher_carrier_extension": "Added one prespecified rotating high/background/hash pathway in each remaining 15 frozen test communities, to increase subject coverage from 3 to 18. No selection by estimator error."
+}

@@ -1,0 +1,2 @@
+-r base/requirements-cpu.txt
+-r revision/requirements-revision.txt

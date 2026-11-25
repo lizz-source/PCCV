@@ -1,0 +1,9 @@
+﻿family,method,normalized_l1_error
+compensatory,antithetic_mc,0.24319284474896458
+compensatory,probe_cubic_cv,0.23086956501111686
+cooperative,antithetic_mc,0.04271214319576731
+cooperative,probe_cubic_cv,0.020592732423950988
+heterogeneous,antithetic_mc,0.05373168334298845
+heterogeneous,probe_cubic_cv,0.020246810639406317
+redundant,antithetic_mc,0.00675390699062687
+redundant,probe_cubic_cv,2.2769327208711283e-16

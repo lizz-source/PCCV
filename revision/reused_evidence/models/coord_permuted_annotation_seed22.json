@@ -1,0 +1,14 @@
+{
+  "representation": "coord_permuted_annotation",
+  "seed": 22,
+  "epochs": 44,
+  "selected_epoch": 36,
+  "validation_bc": 0.40769989603126106,
+  "test_bc": 0.40622996602250244,
+  "test_jsd": 0.14339051431622998,
+  "test_mean_absent_mass": 0.0005621681926452859,
+  "seconds": 626.5522814000142,
+  "checkpoint_sha256": "d66da221970fd8745bf435a2ac3abbf5978f3c2b4daad4d0e4452cda6157a911",
+  "column_permutation_seed": 20261121,
+  "note": "same column permutation for all species"
+}

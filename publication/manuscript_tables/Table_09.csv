@@ -1,0 +1,5 @@
+﻿Replacement,Cases,Rank correlation,Top-five Jaccard,Absolute mass,Mass ratio
+Zero,36,1.0000,1.0000,0.04193,1.0000
+Positive-feature median,36,0.5083,0.4286,0.05842,1.2544
+Local carrier lower quartile,36,0.5538,0.3393,0.07924,1.6998
+Local carrier minimum,36,-0.0204,0.1111,0.28399,6.2135

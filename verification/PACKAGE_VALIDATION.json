@@ -1,0 +1,277 @@
+{
+  "prepared_date": "2026-11-25",
+  "numerical_verification": {
+    "all_pass": true,
+    "mode": "verify",
+    "checkpoint_objects_reloaded": 60,
+    "exact_references_recomputed": 318,
+    "max_exact_reference_difference": 0.0,
+    "baseline_tests_pass": true,
+    "reference_release_modified": false,
+    "full_pipeline_rerun": false,
+    "real_models_retrained": false,
+    "elapsed_seconds": 18.123065300002054,
+    "python": "3.12.14",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "stages": [
+      {
+        "script": "revision/src/verify_evidence.py",
+        "arguments": [],
+        "exit_code": 0,
+        "seconds": 15.07404250000036
+      }
+    ],
+    "scope": "Numerical verification in the executing environment; not a claim of clean-machine installation or biological validation."
+  },
+  "figure_and_table_reconstruction": {
+    "figures": [
+      {
+        "figure": 1,
+        "size_original": [
+          6576,
+          4536
+        ],
+        "size_regenerated": [
+          6576,
+          4536
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 2,
+        "size_original": [
+          6069,
+          2949
+        ],
+        "size_regenerated": [
+          6069,
+          2949
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 3,
+        "size_original": [
+          6066,
+          2949
+        ],
+        "size_regenerated": [
+          6066,
+          2949
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 4,
+        "size_original": [
+          6405,
+          2418
+        ],
+        "size_regenerated": [
+          6405,
+          2418
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 5,
+        "size_original": [
+          6069,
+          4714
+        ],
+        "size_regenerated": [
+          6069,
+          4714
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 6,
+        "size_original": [
+          6069,
+          4714
+        ],
+        "size_regenerated": [
+          6069,
+          4714
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 7,
+        "size_original": [
+          6669,
+          4749
+        ],
+        "size_regenerated": [
+          6669,
+          4749
+        ],
+        "pixels_identical": false,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 8,
+        "size_original": [
+          6345,
+          2418
+        ],
+        "size_regenerated": [
+          6345,
+          2418
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 9,
+        "size_original": [
+          6525,
+          3340
+        ],
+        "size_regenerated": [
+          6525,
+          3340
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 10,
+        "size_original": [
+          7269,
+          2949
+        ],
+        "size_regenerated": [
+          7269,
+          2949
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      {
+        "figure": 11,
+        "size_original": [
+          6066,
+          2949
+        ],
+        "size_regenerated": [
+          6066,
+          2949
+        ],
+        "pixels_identical": true,
+        "submission_dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    ],
+    "writing_tables": [
+      {
+        "file": "ablation_budget32.csv",
+        "identical": true
+      },
+      {
+        "file": "actual_attribution_cost_medians.csv",
+        "identical": true
+      },
+      {
+        "file": "allocation_error_exact_cases.csv",
+        "identical": true
+      },
+      {
+        "file": "baseline_rank_and_magnitude.csv",
+        "identical": true
+      },
+      {
+        "file": "controlled_recent_budget32.csv",
+        "identical": true
+      },
+      {
+        "file": "eight_carrier_budget32.csv",
+        "identical": true
+      },
+      {
+        "file": "eight_carrier_game_means.csv",
+        "identical": true
+      },
+      {
+        "file": "full_allocation_against_saved_reference.csv",
+        "identical": true
+      },
+      {
+        "file": "holdout_exact_case_means.csv",
+        "identical": true
+      },
+      {
+        "file": "holdout_exact_summary.csv",
+        "identical": true
+      },
+      {
+        "file": "new_holdout_designs.csv",
+        "identical": true
+      },
+      {
+        "file": "polyshap_all_fixed_frontiers.csv",
+        "identical": true
+      },
+      {
+        "file": "prediction_rows_added.csv",
+        "identical": true
+      },
+      {
+        "file": "primary_real_accuracy.csv",
+        "identical": true
+      },
+      {
+        "file": "recent_real_accuracy_and_serial_cost.csv",
+        "identical": true
+      }
+    ],
+    "all_source_tables_identical": true,
+    "rendering_note": "Ten PNGs are pixel-identical. Figure 7 retains identical dimensions and numerical source values, with raster differences; both renderings were visually checked. Distributed PNG bytes are taken from the revised manuscript."
+  },
+  "commands_executed": [
+    "python scripts/check_release.py",
+    "python run_revision.py --mode verify --output-dir <new isolated verification directory>",
+    "python <verification directory>/publication/publication_figures.py"
+  ],
+  "dependency_scope": "Existing project scientific dependencies; no claim of a fresh install or a complete new training/comparison run.",
+  "post_archive_check": "The final paired archives are additionally extracted and verified before delivery; the outer delivery report records that result."
+}

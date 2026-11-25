@@ -1,0 +1,145 @@
+{
+  "manuscript": [
+    {
+      "file": "publication/manuscript_tables/Table_01.csv",
+      "physical_table_index": 1,
+      "rows": 6,
+      "columns": 5
+    },
+    {
+      "file": "publication/manuscript_tables/Table_02.csv",
+      "physical_table_index": 2,
+      "rows": 7,
+      "columns": 4
+    },
+    {
+      "file": "publication/manuscript_tables/Table_03.csv",
+      "physical_table_index": 3,
+      "rows": 20,
+      "columns": 5
+    },
+    {
+      "file": "publication/manuscript_tables/Table_04.csv",
+      "physical_table_index": 4,
+      "rows": 5,
+      "columns": 7
+    },
+    {
+      "file": "publication/manuscript_tables/Table_05.csv",
+      "physical_table_index": 5,
+      "rows": 13,
+      "columns": 8
+    },
+    {
+      "file": "publication/manuscript_tables/Table_06.csv",
+      "physical_table_index": 6,
+      "rows": 5,
+      "columns": 4
+    },
+    {
+      "file": "publication/manuscript_tables/Table_07.csv",
+      "physical_table_index": 7,
+      "rows": 7,
+      "columns": 7
+    },
+    {
+      "file": "publication/manuscript_tables/Table_08.csv",
+      "physical_table_index": 8,
+      "rows": 7,
+      "columns": 6
+    },
+    {
+      "file": "publication/manuscript_tables/Table_09.csv",
+      "physical_table_index": 9,
+      "rows": 5,
+      "columns": 6
+    }
+  ],
+  "supplement": [
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_01.csv",
+      "physical_table_index": 1,
+      "rows": 36,
+      "columns": 2
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_02.csv",
+      "physical_table_index": 2,
+      "rows": 21,
+      "columns": 7
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_03.csv",
+      "physical_table_index": 3,
+      "rows": 13,
+      "columns": 4
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_04.csv",
+      "physical_table_index": 4,
+      "rows": 8,
+      "columns": 5
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_05.csv",
+      "physical_table_index": 5,
+      "rows": 5,
+      "columns": 6
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_06.csv",
+      "physical_table_index": 6,
+      "rows": 5,
+      "columns": 5
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_07.csv",
+      "physical_table_index": 7,
+      "rows": 7,
+      "columns": 5
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_08.csv",
+      "physical_table_index": 8,
+      "rows": 7,
+      "columns": 3
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_09.csv",
+      "physical_table_index": 9,
+      "rows": 7,
+      "columns": 4
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_10.csv",
+      "physical_table_index": 10,
+      "rows": 5,
+      "columns": 5
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_11.csv",
+      "physical_table_index": 11,
+      "rows": 13,
+      "columns": 4
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_12.csv",
+      "physical_table_index": 12,
+      "rows": 13,
+      "columns": 8
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_13.csv",
+      "physical_table_index": 13,
+      "rows": 13,
+      "columns": 8
+    },
+    {
+      "file": "publication/supplementary_tables/Supplementary_Table_Panel_14.csv",
+      "physical_table_index": 14,
+      "rows": 22,
+      "columns": 3
+    }
+  ],
+  "note": "Display snapshots from the current submitted documents, not a replacement for the raw numerical source files. Supplementary S5, S6 and S7 have multiple panels."
+}

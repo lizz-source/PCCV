@@ -1,0 +1,619 @@
+﻿TY  - JOUR
+ID  - 1
+TI  - PICRUSt2 for prediction of metagenome functions
+PY  - 2020
+T2  - Nat. Biotechnol
+AU  - Douglas, G.M.
+AU  - Maffei, V.J.
+AU  - Zaneveld, J.R.
+AU  - Yurgel, S.N.
+AU  - Brown, J.R.
+AU  - Taylor, C.M.
+AU  - Huttenhower, C.
+AU  - Langille, M.G.I.
+DO  - 10.1038/s41587-020-0548-6
+UR  - https://doi.org/10.1038/s41587-020-0548-6
+VL  - 38
+SP  - 685
+EP  - 688
+N1  - Revised manuscript reference 1. Douglas, G.M.; Maffei, V.J.; Zaneveld, J.R.; Yurgel, S.N.; Brown, J.R.; Taylor, C.M.; Huttenhower, C.; Langille, M.G.I. PICRUSt2 for prediction of metagenome functions. Nat. Biotechnol. 2020, 38, 685–688. https://doi.org/10.1038/s41587-020-0548-6.
+ER  - 
+
+TY  - JOUR
+ID  - 2
+TI  - Integrating taxonomic, functional, and strain-level profiling of diverse microbial communities with bioBakery 3
+PY  - 2021
+T2  - eLife
+AU  - Beghini, F.
+AU  - McIver, L.J.
+AU  - Blanco-Míguez, A.
+AU  - Dubois, L.
+AU  - Asnicar, F.
+AU  - Maharjan, S.
+AU  - Mailyan, A.
+AU  - Manghi, P.
+AU  - Scholz, M.
+AU  - Thomas, A.M.
+DO  - 10.7554/eLife.65088
+UR  - https://doi.org/10.7554/eLife.65088
+VL  - 10
+SP  - e65088
+N1  - Revised manuscript reference 2. Beghini, F.; McIver, L.J.; Blanco-Míguez, A.; Dubois, L.; Asnicar, F.; Maharjan, S.; Mailyan, A.; Manghi, P.; Scholz, M.; Thomas, A.M.; et al. Integrating taxonomic, functional, and strain-level profiling of diverse microbial communities with bioBakery 3. eLife 2021, 10, e65088. https://doi.org/10.7554/eLife.65088.
+ER  - 
+
+TY  - JOUR
+ID  - 3
+TI  - Gut microbiome structure and metabolic activity in inflammatory bowel disease
+PY  - 2019
+T2  - Nat. Microbiol
+AU  - Franzosa, E.A.
+AU  - Sirota-Madi, A.
+AU  - Avila-Pacheco, J.
+AU  - Fornelos, N.
+AU  - Haiser, H.J.
+AU  - Reinker, S.
+AU  - Vatanen, T.
+AU  - Hall, A.B.
+AU  - Mallick, H.
+AU  - McIver, L.J.
+DO  - 10.1038/s41564-018-0306-4
+UR  - https://doi.org/10.1038/s41564-018-0306-4
+VL  - 4
+SP  - 293
+EP  - 305
+N1  - Revised manuscript reference 3. Franzosa, E.A.; Sirota-Madi, A.; Avila-Pacheco, J.; Fornelos, N.; Haiser, H.J.; Reinker, S.; Vatanen, T.; Hall, A.B.; Mallick, H.; McIver, L.J.; et al. Gut microbiome structure and metabolic activity in inflammatory bowel disease. Nat. Microbiol. 2019, 4, 293–305. https://doi.org/10.1038/s41564-018-0306-4.
+ER  - 
+
+TY  - JOUR
+ID  - 4
+TI  - Common principles and best practices for engineering microbiomes
+PY  - 2019
+T2  - Nat. Rev. Microbiol
+AU  - Lawson, C.E.
+AU  - Harcombe, W.R.
+AU  - Hatzenpichler, R.
+AU  - Lindemann, S.R.
+AU  - Löffler, F.E.
+AU  - O’Malley, M.A.
+AU  - García Martín, H.
+AU  - Pfleger, B.F.
+AU  - Raskin, L.
+AU  - Venturelli, O.S.
+DO  - 10.1038/s41579-019-0255-9
+UR  - https://doi.org/10.1038/s41579-019-0255-9
+VL  - 17
+SP  - 725
+EP  - 741
+N1  - Revised manuscript reference 4. Lawson, C.E.; Harcombe, W.R.; Hatzenpichler, R.; Lindemann, S.R.; Löffler, F.E.; O’Malley, M.A.; García Martín, H.; Pfleger, B.F.; Raskin, L.; Venturelli, O.S.; et al. Common principles and best practices for engineering microbiomes. Nat. Rev. Microbiol. 2019, 17, 725–741. https://doi.org/10.1038/s41579-019-0255-9.
+ER  - 
+
+TY  - JOUR
+ID  - 5
+TI  - Cheese rind communities provide tractable systems for in situ and in vitro studies of microbial diversity
+PY  - 2014
+T2  - Cell
+AU  - Wolfe, B.E.
+AU  - Button, J.E.
+AU  - Santarelli, M.
+AU  - Dutton, R.J.
+DO  - 10.1016/j.cell.2014.05.041
+UR  - https://doi.org/10.1016/j.cell.2014.05.041
+VL  - 158
+SP  - 422
+EP  - 433
+N1  - Revised manuscript reference 5. Wolfe, B.E.; Button, J.E.; Santarelli, M.; Dutton, R.J. Cheese rind communities provide tractable systems for in situ and in vitro studies of microbial diversity. Cell 2014, 158, 422–433. https://doi.org/10.1016/j.cell.2014.05.041.
+ER  - 
+
+TY  - JOUR
+ID  - 6
+TI  - Deciphering microbial interactions in synthetic human gut microbiome communities
+PY  - 2018
+T2  - Mol. Syst. Biol
+AU  - Venturelli, O.S.
+AU  - Carr, A.V.
+AU  - Fisher, G.
+AU  - Hsu, R.H.
+AU  - Lau, R.
+AU  - Bowen, B.P.
+AU  - Hromada, S.
+AU  - Northen, T.
+AU  - Arkin, A.P.
+DO  - 10.15252/msb.20178157
+UR  - https://doi.org/10.15252/msb.20178157
+VL  - 14
+SP  - e8157
+N1  - Revised manuscript reference 6. Venturelli, O.S.; Carr, A.V.; Fisher, G.; Hsu, R.H.; Lau, R.; Bowen, B.P.; Hromada, S.; Northen, T.; Arkin, A.P. Deciphering microbial interactions in synthetic human gut microbiome communities. Mol. Syst. Biol. 2018, 14, e8157. https://doi.org/10.15252/msb.20178157.
+ER  - 
+
+TY  - JOUR
+ID  - 7
+TI  - Massively parallel screening of synthetic microbial communities
+PY  - 2019
+T2  - Proc. Natl. Acad. Sci. USA
+AU  - Kehe, J.
+AU  - Kulesa, A.
+AU  - Ortiz, A.
+AU  - Ackerman, C.M.
+AU  - Thakku, S.G.
+AU  - Sellers, D.
+AU  - Kuehn, S.
+AU  - Gore, J.
+AU  - Friedman, J.
+AU  - Blainey, P.C.
+DO  - 10.1073/pnas.1900102116
+UR  - https://doi.org/10.1073/pnas.1900102116
+VL  - 116
+SP  - 12804
+EP  - 12809
+N1  - Revised manuscript reference 7. Kehe, J.; Kulesa, A.; Ortiz, A.; Ackerman, C.M.; Thakku, S.G.; Sellers, D.; Kuehn, S.; Gore, J.; Friedman, J.; Blainey, P.C. Massively parallel screening of synthetic microbial communities. Proc. Natl. Acad. Sci. USA 2019, 116, 12804–12809. https://doi.org/10.1073/pnas.1900102116.
+ER  - 
+
+TY  - JOUR
+ID  - 8
+TI  - Microbial interactions: From networks to models
+PY  - 2012
+T2  - Nat. Rev. Microbiol
+AU  - Faust, K.
+AU  - Raes, J.
+DO  - 10.1038/nrmicro2832
+UR  - https://doi.org/10.1038/nrmicro2832
+VL  - 10
+SP  - 538
+EP  - 550
+N1  - Revised manuscript reference 8. Faust, K.; Raes, J. Microbial interactions: From networks to models. Nat. Rev. Microbiol. 2012, 10, 538–550. https://doi.org/10.1038/nrmicro2832.
+ER  - 
+
+TY  - JOUR
+ID  - 9
+TI  - Systematic characterization and analysis of the taxonomic drivers of functional shifts in the human microbiome
+PY  - 2017
+T2  - Cell Host Microbe
+AU  - Manor, O.
+AU  - Borenstein, E.
+DO  - 10.1016/j.chom.2016.12.014
+UR  - https://doi.org/10.1016/j.chom.2016.12.014
+VL  - 21
+SP  - 254
+EP  - 267
+N1  - Revised manuscript reference 9. Manor, O.; Borenstein, E. Systematic characterization and analysis of the taxonomic drivers of functional shifts in the human microbiome. Cell Host Microbe 2017, 21, 254–267. https://doi.org/10.1016/j.chom.2016.12.014.
+ER  - 
+
+TY  - JOUR
+ID  - 10
+TI  - MIMOSA2: A metabolic network-based tool for inferring mechanism-supported relationships in microbiome–metabolome data
+PY  - 2022
+T2  - Bioinformatics
+AU  - Noecker, C.
+AU  - Eng, A.
+AU  - Muller, E.
+AU  - Borenstein, E.
+DO  - 10.1093/bioinformatics/btac003
+UR  - https://doi.org/10.1093/bioinformatics/btac003
+VL  - 38
+SP  - 1615
+EP  - 1623
+N1  - Revised manuscript reference 10. Noecker, C.; Eng, A.; Muller, E.; Borenstein, E. MIMOSA2: A metabolic network-based tool for inferring mechanism-supported relationships in microbiome–metabolome data. Bioinformatics 2022, 38, 1615–1623. https://doi.org/10.1093/bioinformatics/btac003.
+ER  - 
+
+TY  - JOUR
+ID  - 11
+TI  - Identifying keystone species in microbial communities using deep learning
+PY  - 2024
+T2  - Nat. Ecol. Evol
+AU  - Wang, X.-W.
+AU  - Sun, Z.
+AU  - Jia, H.
+AU  - Michel-Mata, S.
+AU  - Angulo, M.T.
+AU  - Dai, L.
+AU  - He, X.
+AU  - Weiss, S.T.
+AU  - Liu, Y.-Y.
+DO  - 10.1038/s41559-023-02250-2
+UR  - https://doi.org/10.1038/s41559-023-02250-2
+VL  - 8
+SP  - 22
+EP  - 31
+N1  - Revised manuscript reference 11. Wang, X.-W.; Sun, Z.; Jia, H.; Michel-Mata, S.; Angulo, M.T.; Dai, L.; He, X.; Weiss, S.T.; Liu, Y.-Y. Identifying keystone species in microbial communities using deep learning. Nat. Ecol. Evol. 2024, 8, 22–31. https://doi.org/10.1038/s41559-023-02250-2.
+ER  - 
+
+TY  - CONF
+ID  - 12
+TI  - A unified approach to interpreting model predictions
+PY  - 2017
+T2  - Advances in Neural Information Processing Systems
+AU  - Lundberg, S.M.
+AU  - Lee, S.-I.
+UR  - https://proceedings.neurips.cc/paper_files/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html
+VL  - 30
+SP  - 4765
+EP  - 4774
+N1  - Revised manuscript reference 12. Lundberg, S.M.; Lee, S.-I. A unified approach to interpreting model predictions. In Advances in Neural Information Processing Systems; 2017; Volume 30, pp. 4765–4774.
+ER  - 
+
+TY  - JOUR
+ID  - 13
+TI  - Explaining by removing: A unified framework for model explanation
+PY  - 2021
+T2  - J. Mach. Learn. Res
+AU  - Covert, I.
+AU  - Lundberg, S.
+AU  - Lee, S.-I.
+UR  - https://jmlr.org/papers/v22/20-1316.html
+VL  - 22
+SP  - 209:1
+EP  - 209:90
+N1  - Revised manuscript reference 13. Covert, I.; Lundberg, S.; Lee, S.-I. Explaining by removing: A unified framework for model explanation. J. Mach. Learn. Res. 2021, 22, 209:1–209:90. Available online: https://jmlr.org/papers/v22/20-1316.html (accessed on 24 November 2026).
+ER  - 
+
+TY  - CONF
+ID  - 14
+TI  - The many Shapley values for model explanation
+PY  - 2020
+T2  - Proceedings of the 37th International Conference on Machine Learning; Proceedings of Machine Learning Research
+AU  - Sundararajan, M.
+AU  - Najmi, A.
+UR  - https://proceedings.mlr.press/v119/sundararajan20b.html
+VL  - 119
+SP  - 9269
+EP  - 9278
+N1  - Revised manuscript reference 14. Sundararajan, M.; Najmi, A. The many Shapley values for model explanation. In Proceedings of the 37th International Conference on Machine Learning; Proceedings of Machine Learning Research, 2020; Volume 119, pp. 9269–9278.
+ER  - 
+
+TY  - CONF
+ID  - 15
+TI  - Feature relevance quantification in explainable AI: A causal problem
+PY  - 2020
+T2  - Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics; Proceedings of Machine Learning Research
+AU  - Janzing, D.
+AU  - Minorics, L.
+AU  - Blöbaum, P.
+UR  - https://proceedings.mlr.press/v108/janzing20a.html
+VL  - 108
+SP  - 2907
+EP  - 2916
+N1  - Revised manuscript reference 15. Janzing, D.; Minorics, L.; Blöbaum, P. Feature relevance quantification in explainable AI: A causal problem. In Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics; Proceedings of Machine Learning Research, 2020; Volume 108, pp. 2907–2916.
+ER  - 
+
+TY  - CONF
+ID  - 16
+TI  - Towards rigorous interpretations: A formalisation of feature attribution
+PY  - 2021
+T2  - Proceedings of the 38th International Conference on Machine Learning; Proceedings of Machine Learning Research
+AU  - Afchar, D.
+AU  - Guigue, V.
+AU  - Hennequin, R.
+UR  - https://proceedings.mlr.press/v139/afchar21a.html
+VL  - 139
+SP  - 76
+EP  - 86
+N1  - Revised manuscript reference 16. Afchar, D.; Guigue, V.; Hennequin, R. Towards rigorous interpretations: A formalisation of feature attribution. In Proceedings of the 38th International Conference on Machine Learning; Proceedings of Machine Learning Research, 2021; Volume 139, pp. 76–86.
+ER  - 
+
+TY  - CONF
+ID  - 17
+TI  - Sanity checks for saliency maps
+PY  - 2018
+T2  - Advances in Neural Information Processing Systems
+AU  - Adebayo, J.
+AU  - Gilmer, J.
+AU  - Muelly, M.
+AU  - Goodfellow, I.
+AU  - Hardt, M.
+AU  - Kim, B.
+UR  - https://proceedings.neurips.cc/paper/2018/hash/294a8ed24b1ad22ec2e7efea049b8737-Abstract.html
+VL  - 31
+N1  - Revised manuscript reference 17. Adebayo, J.; Gilmer, J.; Muelly, M.; Goodfellow, I.; Hardt, M.; Kim, B. Sanity checks for saliency maps. In Advances in Neural Information Processing Systems; 2018; Volume 31.
+ER  - 
+
+TY  - JOUR
+ID  - 18
+TI  - Sampling permutations for Shapley value estimation
+PY  - 2022
+T2  - J. Mach. Learn. Res
+AU  - Mitchell, R.
+AU  - Cooper, J.
+AU  - Frank, E.
+AU  - Holmes, G.
+UR  - https://jmlr.org/papers/v23/21-0439.html
+VL  - 23
+SP  - 43:1
+EP  - 43:46
+N1  - Revised manuscript reference 18. Mitchell, R.; Cooper, J.; Frank, E.; Holmes, G. Sampling permutations for Shapley value estimation. J. Mach. Learn. Res. 2022, 23, 43:1–43:46. Available online: https://jmlr.org/papers/v23/21-0439.html (accessed on 24 November 2026).
+ER  - 
+
+TY  - CONF
+ID  - 19
+TI  - Improving KernelSHAP: Practical Shapley value estimation using linear regression
+PY  - 2021
+T2  - Proceedings of the 24th International Conference on Artificial Intelligence and Statistics; Proceedings of Machine Learning Research
+AU  - Covert, I.
+AU  - Lee, S.-I.
+UR  - https://proceedings.mlr.press/v130/covert21a.html
+VL  - 130
+SP  - 3457
+EP  - 3465
+N1  - Revised manuscript reference 19. Covert, I.; Lee, S.-I. Improving KernelSHAP: Practical Shapley value estimation using linear regression. In Proceedings of the 24th International Conference on Artificial Intelligence and Statistics; Proceedings of Machine Learning Research, 2021; Volume 130, pp. 3457–3465.
+ER  - 
+
+TY  - CHAP
+ID  - 20
+TI  - Stabilizing estimates of Shapley values with control variates
+PY  - 2024
+T2  - Explainable Artificial Intelligence, xAI
+AU  - Goldwasser, J.
+AU  - Hooker, G.
+DO  - 10.1007/978-3-031-63797-1_21
+UR  - https://doi.org/10.1007/978-3-031-63797-1_21
+VL  - 2154
+SP  - 416
+EP  - 439
+N1  - Revised manuscript reference 20. Goldwasser, J.; Hooker, G. Stabilizing estimates of Shapley values with control variates. In Explainable Artificial Intelligence, xAI 2024; Communications in Computer and Information Science; Springer: Cham, Switzerland, 2024; Volume 2154, pp. 416–439. https://doi.org/10.1007/978-3-031-63797-1_21.
+ER  - 
+
+TY  - CONF
+ID  - 21
+TI  - PolySHAP: Extending KernelSHAP with interaction-informed polynomial regression
+PY  - 2026
+T2  - Proceedings of the International Conference on Learning Representations
+AU  - Fumagalli, F.
+AU  - Witter, R.T.
+AU  - Musco, C.
+UR  - https://arxiv.org/abs/2601.18608
+N1  - Revised manuscript reference 21. Fumagalli, F.; Witter, R.T.; Musco, C. PolySHAP: Extending KernelSHAP with interaction-informed polynomial regression. In Proceedings of the International Conference on Learning Representations, 2026. Available online: https://arxiv.org/abs/2601.18608 (accessed on 24 November 2026).
+ER  - 
+
+TY  - CONF
+ID  - 22
+TI  - An odd estimator for Shapley values
+PY  - 2026
+T2  - Proceedings of the 43rd International Conference on Machine Learning; Proceedings of Machine Learning Research
+AU  - Fumagalli, F.
+AU  - Butler, L.
+AU  - Kang, J.S.
+AU  - Ramchandran, K.
+AU  - Witter, R.T.
+UR  - https://proceedings.mlr.press/v306/fumagalli26a.html
+VL  - 306
+SP  - 32341
+EP  - 32365
+N1  - Revised manuscript reference 22. Fumagalli, F.; Butler, L.; Kang, J.S.; Ramchandran, K.; Witter, R.T. An odd estimator for Shapley values. In Proceedings of the 43rd International Conference on Machine Learning; Proceedings of Machine Learning Research, 2026; Volume 306, pp. 32341–32365.
+ER  - 
+
+TY  - CONF
+ID  - 23
+TI  - Provably accurate Shapley value estimation via leverage score sampling
+PY  - 2025
+T2  - Proceedings of the International Conference on Learning Representations
+AU  - Musco, C.
+AU  - Witter, R.T.
+UR  - https://arxiv.org/abs/2410.01917
+N1  - Revised manuscript reference 23. Musco, C.; Witter, R.T. Provably accurate Shapley value estimation via leverage score sampling. In Proceedings of the International Conference on Learning Representations, 2025. Available online: https://arxiv.org/abs/2410.01917 (accessed on 24 November 2026).
+ER  - 
+
+TY  - CONF
+ID  - 24
+TI  - Regression-adjusted Monte Carlo estimators for Shapley values and probabilistic values
+PY  - 2025
+T2  - Advances in Neural Information Processing Systems
+AU  - Witter, R.T.
+AU  - Liu, Y.
+AU  - Musco, C.
+DO  - 10.52202/085713-0715
+UR  - https://doi.org/10.52202/085713-0715
+VL  - 38
+N1  - Revised manuscript reference 24. Witter, R.T.; Liu, Y.; Musco, C. Regression-adjusted Monte Carlo estimators for Shapley values and probabilistic values. In Advances in Neural Information Processing Systems; 2025; Volume 38. https://doi.org/10.52202/085713-0715.
+ER  - 
+
+TY  - CONF
+ID  - 25
+TI  - Token merging: Your ViT but faster
+PY  - 2023
+T2  - Proceedings of the International Conference on Learning Representations
+AU  - Bolya, D.
+AU  - Fu, C.-Y.
+AU  - Dai, X.
+AU  - Zhang, P.
+AU  - Feichtenhofer, C.
+AU  - Hoffman, J.
+UR  - https://arxiv.org/abs/2210.09461
+N1  - Revised manuscript reference 25. Bolya, D.; Fu, C.-Y.; Dai, X.; Zhang, P.; Feichtenhofer, C.; Hoffman, J. Token merging: Your ViT but faster. In Proceedings of the International Conference on Learning Representations, 2023. Available online: https://arxiv.org/abs/2210.09461 (accessed on 24 November 2026).
+ER  - 
+
+TY  - JOUR
+ID  - 26
+TI  - Accessible, curated metagenomic data through ExperimentHub
+PY  - 2017
+T2  - Nat. Methods
+AU  - Pasolli, E.
+AU  - Schiffer, L.
+AU  - Manghi, P.
+AU  - Renson, A.
+AU  - Obenchain, V.
+AU  - Truong, D.T.
+AU  - Beghini, F.
+AU  - Malik, F.
+AU  - Ramos, M.
+AU  - Dowd, J.B.
+DO  - 10.1038/nmeth.4468
+UR  - https://doi.org/10.1038/nmeth.4468
+VL  - 14
+SP  - 1023
+EP  - 1024
+N1  - Revised manuscript reference 26. Pasolli, E.; Schiffer, L.; Manghi, P.; Renson, A.; Obenchain, V.; Truong, D.T.; Beghini, F.; Malik, F.; Ramos, M.; Dowd, J.B.; et al. Accessible, curated metagenomic data through ExperimentHub. Nat. Methods 2017, 14, 1023–1024. https://doi.org/10.1038/nmeth.4468.
+ER  - 
+
+TY  - JOUR
+ID  - 27
+TI  - Microbiome connections with host metabolism and habitual diet from 1,098 deeply phenotyped individuals
+PY  - 2021
+T2  - Nat. Med
+AU  - Asnicar, F.
+AU  - Berry, S.E.
+AU  - Valdes, A.M.
+AU  - Nguyen, L.H.
+AU  - Piccinno, G.
+AU  - Drew, D.A.
+AU  - Leeming, E.
+AU  - Gibson, R.
+AU  - Le Roy, C.
+AU  - Al Khatib, H.
+DO  - 10.1038/s41591-020-01183-8
+UR  - https://doi.org/10.1038/s41591-020-01183-8
+VL  - 27
+SP  - 321
+EP  - 332
+N1  - Revised manuscript reference 27. Asnicar, F.; Berry, S.E.; Valdes, A.M.; Nguyen, L.H.; Piccinno, G.; Drew, D.A.; Leeming, E.; Gibson, R.; Le Roy, C.; Al Khatib, H.; et al. Microbiome connections with host metabolism and habitual diet from 1,098 deeply phenotyped individuals. Nat. Med. 2021, 27, 321–332. https://doi.org/10.1038/s41591-020-01183-8.
+ER  - 
+
+TY  - CONF
+ID  - 28
+TI  - Attention is all you need
+PY  - 2017
+T2  - Advances in Neural Information Processing Systems
+AU  - Vaswani, A.
+AU  - Shazeer, N.
+AU  - Parmar, N.
+AU  - Uszkoreit, J.
+AU  - Jones, L.
+AU  - Gomez, A.N.
+AU  - Kaiser, Ł.
+AU  - Polosukhin, I.
+UR  - https://arxiv.org/abs/1706.03762
+VL  - 30
+SP  - 5998
+EP  - 6008
+N1  - Revised manuscript reference 28. Vaswani, A.; Shazeer, N.; Parmar, N.; Uszkoreit, J.; Jones, L.; Gomez, A.N.; Kaiser, Ł.; Polosukhin, I. Attention is all you need. In Advances in Neural Information Processing Systems; 2017; Volume 30, pp. 5998–6008.
+ER  - 
+
+TY  - CONF
+ID  - 29
+TI  - Decoupled weight decay regularization
+PY  - 2019
+T2  - Proceedings of the International Conference on Learning Representations
+AU  - Loshchilov, I.
+AU  - Hutter, F.
+UR  - https://openreview.net/forum?id=Bkg6RiCqY7
+N1  - Revised manuscript reference 29. Loshchilov, I.; Hutter, F. Decoupled weight decay regularization. In Proceedings of the International Conference on Learning Representations, 2019. Available online: https://openreview.net/forum?id=Bkg6RiCqY7 (accessed on 24 November 2026).
+ER  - 
+
+TY  - JOUR
+ID  - 30
+TI  - An ordination of the upland forest communities of Southern Wisconsin
+PY  - 1957
+T2  - Ecol. Monogr
+AU  - Bray, J.R.
+AU  - Curtis, J.T.
+DO  - 10.2307/1942268
+UR  - https://doi.org/10.2307/1942268
+VL  - 27
+SP  - 325
+EP  - 349
+N1  - Revised manuscript reference 30. Bray, J.R.; Curtis, J.T. An ordination of the upland forest communities of Southern Wisconsin. Ecol. Monogr. 1957, 27, 325–349. https://doi.org/10.2307/1942268.
+ER  - 
+
+TY  - JOUR
+ID  - 31
+TI  - Divergence measures based on the Shannon entropy
+PY  - 1991
+T2  - IEEE Trans. Inf. Theory
+AU  - Lin, J.
+DO  - 10.1109/18.61115
+UR  - https://doi.org/10.1109/18.61115
+VL  - 37
+SP  - 145
+EP  - 151
+N1  - Revised manuscript reference 31. Lin, J. Divergence measures based on the Shannon entropy. IEEE Trans. Inf. Theory 1991, 37, 145–151. https://doi.org/10.1109/18.61115.
+ER  - 
+
+TY  - JOUR
+ID  - 32
+TI  - Improving reproducibility in machine learning research: A report from the NeurIPS 2019 reproducibility program
+PY  - 2021
+T2  - J. Mach. Learn. Res
+AU  - Pineau, J.
+AU  - Vincent-Lamarre, P.
+AU  - Sinha, K.
+AU  - Larivière, V.
+AU  - Beygelzimer, A.
+AU  - d’Alché-Buc, F.
+AU  - Fox, E.
+AU  - Larochelle, H.
+UR  - https://jmlr.org/papers/v22/20-303.html
+VL  - 22
+SP  - 164:1
+EP  - 164:20
+N1  - Revised manuscript reference 32. Pineau, J.; Vincent-Lamarre, P.; Sinha, K.; Larivière, V.; Beygelzimer, A.; d’Alché-Buc, F.; Fox, E.; Larochelle, H. Improving reproducibility in machine learning research: A report from the NeurIPS 2019 reproducibility program. J. Mach. Learn. Res. 2021, 22, 164:1–164:20. Available online: https://jmlr.org/papers/v22/20-303.html (accessed on 24 November 2026).
+ER  - 
+
+TY  - CONF
+ID  - 33
+TI  - PyTorch: An imperative style, high-performance deep learning library
+PY  - 2019
+T2  - Advances in Neural Information Processing Systems
+AU  - Paszke, A.
+AU  - Gross, S.
+AU  - Massa, F.
+AU  - Lerer, A.
+AU  - Bradbury, J.
+AU  - Chanan, G.
+AU  - Killeen, T.
+AU  - Lin, Z.
+AU  - Gimelshein, N.
+AU  - Antiga, L.
+UR  - https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html
+VL  - 32
+N1  - Revised manuscript reference 33. Paszke, A.; Gross, S.; Massa, F.; Lerer, A.; Bradbury, J.; Chanan, G.; Killeen, T.; Lin, Z.; Gimelshein, N.; Antiga, L.; et al. PyTorch: An imperative style, high-performance deep learning library. In Advances in Neural Information Processing Systems; 2019; Volume 32.
+ER  - 
+
+TY  - CONF
+ID  - 34
+TI  - Shapley explainability on the data manifold
+PY  - 2021
+T2  - Proceedings of the International Conference on Learning Representations
+AU  - Frye, C.
+AU  - de Mijolla, D.
+AU  - Begley, T.
+AU  - Cowton, L.
+AU  - Stanley, M.
+AU  - Feige, I.
+UR  - https://arxiv.org/abs/2006.01272
+N1  - Revised manuscript reference 34. Frye, C.; de Mijolla, D.; Begley, T.; Cowton, L.; Stanley, M.; Feige, I. Shapley explainability on the data manifold. In Proceedings of the International Conference on Learning Representations, 2021. Available online: https://arxiv.org/abs/2006.01272 (accessed on 24 November 2026).
+ER  - 
+
+TY  - JOUR
+ID  - 35
+TI  - The statistical analysis of compositional data
+PY  - 1982
+T2  - J. R. Stat. Soc. B
+AU  - Aitchison, J.
+DO  - 10.1111/j.2517-6161.1982.tb01195.x
+UR  - https://doi.org/10.1111/j.2517-6161.1982.tb01195.x
+VL  - 44
+SP  - 139
+EP  - 160
+N1  - Revised manuscript reference 35. Aitchison, J. The statistical analysis of compositional data. J. R. Stat. Soc. B 1982, 44, 139–160. https://doi.org/10.1111/j.2517-6161.1982.tb01195.x.
+ER  - 
+
+TY  - JOUR
+ID  - 36
+TI  - Best practices for analysing microbiomes
+PY  - 2018
+T2  - Nat. Rev. Microbiol
+AU  - Knight, R.
+AU  - Vrbanac, A.
+AU  - Taylor, B.C.
+AU  - Aksenov, A.
+AU  - Callewaert, C.
+AU  - Debelius, J.
+AU  - Gonzalez, A.
+AU  - Kosciolek, T.
+AU  - McCall, L.-I.
+AU  - McDonald, D.
+DO  - 10.1038/s41579-018-0029-9
+UR  - https://doi.org/10.1038/s41579-018-0029-9
+VL  - 16
+SP  - 410
+EP  - 422
+N1  - Revised manuscript reference 36. Knight, R.; Vrbanac, A.; Taylor, B.C.; Aksenov, A.; Callewaert, C.; Debelius, J.; Gonzalez, A.; Kosciolek, T.; McCall, L.-I.; McDonald, D.; et al. Best practices for analysing microbiomes. Nat. Rev. Microbiol. 2018, 16, 410–422. https://doi.org/10.1038/s41579-018-0029-9.
+ER  - 

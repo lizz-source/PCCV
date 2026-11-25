@@ -1,0 +1,7 @@
+﻿Target and budget,Cases,Allocation,MC,PCCV,Paired difference,95% interval
+8-carrier conditionalM = 16,216,1.27505,0.09951,0.09244,-0.00698,"[-0.00940, -0.00454]"
+12-carrier conditionalM = 32,51,1.22186,0.08116,0.07624,-0.00849,"[-0.01370, -0.00350]"
+14-carrier conditionalM = 32,51,1.26361,0.08320,0.07995,-0.00491,"[-0.00774, -0.00217]"
+Complete carrier gameM = 32,18,1.28126,0.09665,0.10529,0.00430,"[0.00127, 0.00741]"
+LifeLinesDeep_201612-carrier conditionalM = 32,9,0.99189,0.06975,0.05617,–,–
+ZeeviD_201512-carrier conditionalM = 32,9,0.94705,0.07909,0.06547,–,–
