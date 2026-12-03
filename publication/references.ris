@@ -402,9 +402,13 @@ AU  - Musco, C.
 DO  - 10.52202/085713-0715
 UR  - https://doi.org/10.52202/085713-0715
 VL  - 38
+<<<<<<< HEAD
 SP  - 24027
 EP  - 24058
 N1  - Revised manuscript reference 24. 24. Witter, R.T.; Liu, Y.; Musco, C. Regression-adjusted Monte Carlo estimators for Shapley values and probabilistic values. In Advances in Neural Information Processing Systems; 2025; Volume 38, pp. 24027–24058. https://doi.org/10.52202/085713-0715.
+=======
+N1  - Revised manuscript reference 24. Witter, R.T.; Liu, Y.; Musco, C. Regression-adjusted Monte Carlo estimators for Shapley values and probabilistic values. In Advances in Neural Information Processing Systems; 2025; Volume 38. https://doi.org/10.52202/085713-0715.
+>>>>>>> b632070c7337c619fd48ebcaa45c2d003e6b6c54
 ER  - 
 
 TY  - CONF
@@ -618,4 +622,8 @@ VL  - 16
 SP  - 410
 EP  - 422
 N1  - Revised manuscript reference 36. Knight, R.; Vrbanac, A.; Taylor, B.C.; Aksenov, A.; Callewaert, C.; Debelius, J.; Gonzalez, A.; Kosciolek, T.; McCall, L.-I.; McDonald, D.; et al. Best practices for analysing microbiomes. Nat. Rev. Microbiol. 2018, 16, 410–422. https://doi.org/10.1038/s41579-018-0029-9.
+<<<<<<< HEAD
 ER  -
+=======
+ER  - 
+>>>>>>> b632070c7337c619fd48ebcaa45c2d003e6b6c54

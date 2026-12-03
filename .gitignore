@@ -7,8 +7,11 @@ revision/cache/
 revision/logs/
 revision/external/
 *.pending*
+<<<<<<< HEAD
 
 # Materialized locked foundation and isolated round-two runs
 minor/foundation/*
 !minor/foundation/MANIFEST.csv
 minor/cache/
+=======
+>>>>>>> b632070c7337c619fd48ebcaa45c2d003e6b6c54

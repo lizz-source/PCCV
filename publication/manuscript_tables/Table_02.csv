@@ -1,5 +1,9 @@
 ﻿Method and assumptions,Proxy and sampling,Calibration and guarantees,Fitting cost and scope
+<<<<<<< HEAD
 PCCVFixed deterministic carrier game,Endpoint-weighted cubic index; reverse-paired permutations; two-fold coefficient fitting,2m + 9 probes; exact proxy attribution; conditionally unbiased residual correction; per-run efficiency and null-player preservation,O(m³ + M m²) beyond queries. Compact direction; gains depend on marginal alignment.
+=======
+PCCVFixed deterministic carrier game,Endpoint-weighted cubic index; reverse-paired permutations; two-fold coefficient fitting,2m + 9 probes; exact proxy attribution; conditionally unbiased residual correction; per-run efficiency and ideal null preservation,O(m³ + M m²) beyond queries. Compact direction; gains depend on marginal alignment.
+>>>>>>> b632070c7337c619fd48ebcaa45c2d003e6b6c54
 ControlSHAP [20]Specified feature-background game,Taylor proxy from derivatives or finite differences; shared target/proxy draws,Analytical proxy values under the stated background assumptions; estimated control coefficient,Derivative and moment construction determines overhead. Background choice and Taylor alignment determine its operating scope.
 PolySHAP [21]Black-box coalition game,Constrained polynomial regression over a fixed or selected frontier; paired or unpaired sampling,Q queried rows; efficiency constraint; consistency under the specified weighted design,Dense-fit bound O(Q p² + p³). Frontier size and sampled identifiability govern finite-budget behavior.
 OddSHAP [22]Black-box coalition game,Tree-screened odd Fourier frontier and paired sampling,Q includes screening; constrained regression on the odd component; consistency under stated conditions,"Tree fitting, interaction extraction and selected-basis solution. Strong accuracy can incur additional fitting work."

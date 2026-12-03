@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "prepared_date": "2026-11-26",
   "artwork": "Original submission white/blue-gray three-column layout, updated with the image editing tool; workflow and rank-shift example retained.",
   "image_assistance": "OpenAI image editing tool, accessed 26 November 2026. Numerical labels checked against archived results.",
@@ -47,4 +48,13 @@
     ]
   },
   "calibration_curve": "Schematic; not an empirical fit plot."
+=======
+  "schematic": "Illustrative carrier scores, not empirical species identities or measured biological activities.",
+  "speedup_source": "revision/out/compression_60_current.csv",
+  "exact_games_source": "revision/out/exact: 216 eight-carrier, 51 twelve-carrier and 51 fourteen-carrier cases",
+  "complete_games_source": "revision/out/full: 18 estimated-reference audit objects",
+  "ratio": "1100:560",
+  "dpi": 600,
+  "note": "New vector summary for the major revision; no inference or fitting is performed."
+>>>>>>> b632070c7337c619fd48ebcaa45c2d003e6b6c54
 }

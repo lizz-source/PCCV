@@ -2,7 +2,11 @@ cff-version: 1.2.0
 message: "Please cite the accompanying manuscript and identify the code version used."
 type: software
 title: "Efficient and Verifiable Carrier-Level Shapley Attribution for Pathway Sensitivity in Microbial Composition Models"
+<<<<<<< HEAD
 version: "3.0.0"
+=======
+version: "2.0.0"
+>>>>>>> b632070c7337c619fd48ebcaa45c2d003e6b6c54
 license: MIT
 authors:
   - family-names: Li
@@ -21,7 +25,13 @@ authors:
     given-names: Shuangping
   - family-names: Mao
     given-names: Jian
+<<<<<<< HEAD
 abstract: "Carrier coordinate-replacement games, exact repeated-token inference, and probe-calibrated control variates with frozen computational references."
 
 date-released: 2026-11-30
+=======
+abstract: "Carrier deletion games, exact repeated-token inference, and probe-calibrated control variates with frozen computational references."
+
+date-released: 2026-11-25
+>>>>>>> b632070c7337c619fd48ebcaa45c2d003e6b6c54
 repository-code: "https://github.com/lizz-source/PCCV"
