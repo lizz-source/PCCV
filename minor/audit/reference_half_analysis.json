@@ -1,0 +1,10 @@
+{
+  "point_estimates_independently_verified": true,
+  "intervals": "Preserved archived verified-subject 10000-percentile-bootstrap intervals; not recalculated with a different seed.",
+  "largest_point_difference": 9.974659986866641e-17,
+  "budgets": [
+    16,
+    32,
+    64
+  ]
+}

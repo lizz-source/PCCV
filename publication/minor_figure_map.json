@@ -1,0 +1,27 @@
+[
+  {
+    "figure": "S2",
+    "source_stem": "Minor_Figure_01_Controlled_Simplification",
+    "png_sha256": "fc5e928478506ae1de6b00d761d24fba33a428b77e884e28e3e47adaee01b0e8"
+  },
+  {
+    "figure": "S3",
+    "source_stem": "Minor_Figure_02_Real_Simplification",
+    "png_sha256": "96f7bdf0d14df4361943aaab9c41d47c0211bf702d491ea5601c2e8fb47df03a"
+  },
+  {
+    "figure": "S4",
+    "source_stem": "Minor_Figure_03_Common_Schedule_Stability",
+    "png_sha256": "c142b78a0810f834e8e733543591b53875085fa585abe731e6a85981cd034a21"
+  },
+  {
+    "figure": "S5",
+    "source_stem": "Minor_Figure_04_Reference_Half_Sensitivity",
+    "png_sha256": "e364d14e09ce33d2655ab51ea3a8bbbea06e29d3de32c8d6143201f499e17f5f"
+  },
+  {
+    "figure": "S6",
+    "source_stem": "Minor_Figure_05_Physical_Cost_Separation",
+    "png_sha256": "bf0fb05c41e23acbffd8f54e015b8295c21b2f14d1373460def11ca5241597c7"
+  }
+]

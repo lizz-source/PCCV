@@ -1,0 +1,11 @@
+{
+  "archived_baseline_rows_reproduced": 1710,
+  "max_archived_nl1_difference": 5.523359547510154e-15,
+  "unclipped_vector_comparisons": 855,
+  "max_unclipped_component_difference": 7.634502714927969e-16,
+  "max_centered_identity_error": 4.150325916274511e-16,
+  "max_mapped_estimator_error": 1.6653345369377348e-16,
+  "max_efficiency_error": 6.661338147750939e-16,
+  "real_verified_subject_units": 15,
+  "not_neural_timing": true
+}

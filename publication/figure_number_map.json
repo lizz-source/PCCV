@@ -1,0 +1,79 @@
+[
+  {
+    "figure": 1,
+    "sha256": "3abebcf01cd89da805539b776cdba17040398f25fc2908aaee6697e1a9cf9bfd",
+    "file": "publication/figures/Figure_01.png",
+    "source_name": "framework_revised.png",
+    "regenerated_at": "publication/revision/figures/framework_revised.png"
+  },
+  {
+    "figure": 2,
+    "sha256": "945ea7a34d11769666d320d2658ceef5a3ae52eaf934f3372cdeb9978aeab9d4",
+    "file": "publication/figures/Figure_02.png",
+    "source_name": "compression_scaling.png",
+    "regenerated_at": "publication/revision/figures/compression_scaling.png"
+  },
+  {
+    "figure": 3,
+    "sha256": "950ea3efb77bc9067d5106cee4f54735977b76ce1c3b26982f878ce90d958934",
+    "file": "publication/figures/Figure_03.png",
+    "source_name": "representation_and_baseline_stability.png",
+    "regenerated_at": "publication/revision/figures/representation_and_baseline_stability.png"
+  },
+  {
+    "figure": 4,
+    "sha256": "fd4c6692a0d358b20b675241506fc139ac6dedad1364e1af3521eeee933187f2",
+    "file": "publication/figures/Figure_04.png",
+    "source_name": "Figure2_ground_truth_attribution.png",
+    "regenerated_at": "base/publication/figures/Figure2_ground_truth_attribution.png"
+  },
+  {
+    "figure": 5,
+    "sha256": "6bf5cff4483fa817b44ea7ac88d6dbc27228b2f3bd156664bf0cbeae55005dbd",
+    "file": "publication/figures/Figure_05.png",
+    "source_name": "eight_carrier_game_units.png",
+    "regenerated_at": "publication/revision/figures/eight_carrier_game_units.png"
+  },
+  {
+    "figure": 6,
+    "sha256": "0a2beb414adf3eefe3b1af9f3abb398fcd0d721b33c528d91b0617a0e8df7b58",
+    "file": "publication/figures/Figure_06.png",
+    "source_name": "controlled_recent_methods.png",
+    "regenerated_at": "publication/revision/figures/controlled_recent_methods.png"
+  },
+  {
+    "figure": 7,
+    "sha256": "543f5356ce90e051e5153af557bfb16d63b7042bd379e92bf90929fb7a80fde9",
+    "file": "publication/figures/Figure_07.png",
+    "source_name": "component_ablation_corrected.png",
+    "regenerated_at": "publication/revision/figures/component_ablation_corrected.png"
+  },
+  {
+    "figure": 8,
+    "sha256": "c8f929d4dc11a5a475052b321dd3e1fbe2773bc5658a577e5c8dade817926c59",
+    "file": "publication/figures/Figure_08.png",
+    "source_name": "Figure5_real_perturbation_faithfulness.png",
+    "regenerated_at": "base/publication/figures/Figure5_real_perturbation_faithfulness.png"
+  },
+  {
+    "figure": 9,
+    "sha256": "31e65ab1b357197ee62f94e630c6b98b9dcefed5143bbaa8ec599ade198547e0",
+    "file": "publication/figures/Figure_09.png",
+    "source_name": "Figure10_real_carrier_case.png",
+    "regenerated_at": "base/publication/figures/Figure10_real_carrier_case.png"
+  },
+  {
+    "figure": 10,
+    "sha256": "261872a50750ae869896f44f15d051cbb3ccdb2c990f2766ec6cfd3b75be0670",
+    "file": "publication/figures/Figure_10.png",
+    "source_name": "real_exact_recent_methods.png",
+    "regenerated_at": "publication/revision/figures/real_exact_recent_methods.png"
+  },
+  {
+    "figure": 11,
+    "sha256": "2facff94ea9b2a3bb52eb6bdc35ce20bfd625f4da11cd338abe80287d75eed30",
+    "file": "publication/figures/Figure_11.png",
+    "source_name": "full_game_recent_methods.png",
+    "regenerated_at": "publication/revision/figures/full_game_recent_methods.png"
+  }
+]

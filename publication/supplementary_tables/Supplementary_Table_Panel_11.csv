@@ -1,0 +1,13 @@
+﻿Mechanism,Budget,Paired MC,PCCV
+Heterogeneous,16,0.0770,0.0332
+Heterogeneous,32,0.0537,0.0202
+Heterogeneous,64,0.0415,0.0139
+Redundant,16,0.0087,0.0000
+Redundant,32,0.0068,0.0000
+Redundant,64,0.0044,0.0000
+Cooperative,16,0.0552,0.0347
+Cooperative,32,0.0427,0.0206
+Cooperative,64,0.0279,0.0149
+Compensatory,16,0.2984,0.4038
+Compensatory,32,0.2432,0.2309
+Compensatory,64,0.1568,0.1581

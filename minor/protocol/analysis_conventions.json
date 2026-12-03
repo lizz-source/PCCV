@@ -1,0 +1,8 @@
+{
+  "base_bootstrap_seed": 20261129,
+  "contrast_specific_seeds": "base + first 8 hex digits of SHA256(contrast key), modulo 2**32",
+  "bootstrap_draws": 10000,
+  "intervals": "Pointwise percentile intervals for declared sensitivity contrasts, not simultaneous guarantees.",
+  "numerical_equality": "For per-case normalized error fractions, differences <=1e-10 reported as numerical ties; raw values retained.",
+  "no_test_tuning": true
+}

@@ -1,0 +1,11 @@
+﻿Mechanism / game,Design,MC,Full clipped,Full unclipped,Endpoint unclipped,Endpoint clip 2,Endpoint scale clip 2
+Heterogeneous,Same permutations,0.11770,0.06414,0.06414,0.06414,0.06414,0.06414
+Redundant,Same permutations,0.01406,0.00477,0.00477,0.00477,0.00477,0.00477
+Cooperative,Same permutations,0.06471,0.05568,0.05568,0.05568,0.05568,0.05568
+Compensatory,Same permutations,0.38599,0.37183,0.37183,0.37183,0.37183,0.37183
+Real conditional,Same permutations,0.09013,0.07868,0.07868,0.07868,0.07868,0.07868
+Heterogeneous,Same ceiling,0.09985,0.06414,0.06414,0.06101,0.06101,0.06101
+Redundant,Same ceiling,0.01176,0.00477,0.00477,0.00457,0.00457,0.00457
+Cooperative,Same ceiling,0.06198,0.05568,0.05568,0.05736,0.05736,0.05736
+Compensatory,Same ceiling,0.36052,0.37183,0.37183,0.35709,0.35709,0.35709
+Real conditional,Same ceiling,0.07891,0.07868,0.07868,0.07236,0.07236,0.07236

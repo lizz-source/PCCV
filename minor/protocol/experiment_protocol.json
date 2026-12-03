@@ -1,0 +1,96 @@
+{
+  "version": "minor-revision-experiments-2026-11-29-v1",
+  "purpose": "Reviewer1 comments1-4; retain original evaluated PCCV, test simplification and sampling-schedule confounding.",
+  "controlled_cases": 40,
+  "controlled_families": [
+    "heterogeneous",
+    "redundant",
+    "cooperative",
+    "compensatory"
+  ],
+  "controlled_budgets": [
+    16,
+    32,
+    64
+  ],
+  "conditional_real_cases": 51,
+  "conditional_m": 12,
+  "conditional_budgets": [
+    32
+  ],
+  "sampling_repetitions": 5,
+  "sampling_seed_formula": "174000 + rep; same streams as archived recent m12 comparisons.",
+  "modes": {
+    "matched_pairs": "All estimators use M-4 permutations. Full control has 2m+9 calibration rows; endpoint control 2m+1.",
+    "fixed_ceiling": "MC uses M; full uses M-4; endpoint uses M-2 permutations. Total ceiling M*(m+1)."
+  },
+  "primary_methods": [
+    "paired_mc",
+    "pccv_full_clip2",
+    "pccv_full_unclipped",
+    "endpoint_unit_unclipped",
+    "endpoint_unit_clip2"
+  ],
+  "secondary_prespecified_method": "endpoint_scale_clip2; q=max(endpoint game values)*(w^T z)^3, clipping beta to [-2,2]. No fitting and no intermediate masks. This is a fixed diagnostic, not a tuned replacement.",
+  "clipping_interpretation": "Full proxy beta clip2 corresponds to effective cubic coefficient bounds +/-2*abs(fitted c). Unit cubic clip2 bounds the effective coefficient directly; not equivalent constraints. Endpoint-scale variant bounds it by +/-2*max(endpoint values).",
+  "equivalence_check": "Reduced cubic with mapped fitted-c clipping compared numerically to the original full estimator on the same permutations. Retains calibration; not presented as a no-fit method.",
+  "zero_variance": "Retain original +1e-30 denominator. Zero endpoint weights remain zero. Diagnose near-zero fitted cubic scale; no outcome-based coefficient threshold selection.",
+  "query_cost": "Every requested coalition row counts including repeated endpoints. One shared reference prediction is separate. Cached exact-game runtimes are not neural runtimes.",
+  "unit": "Average sampling runs within case. Controlled intervals resample 10 game seeds within family. Real intervals average pathways within verified subject before resampling; 3 ambiguous cases omitted from subject inference.",
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 20261129,
+  "common_schedule": {
+    "cases": "All 18 preselected complete-game contexts in revision/out/full. No outcome selection.",
+    "model_seeds": [
+      11,
+      22,
+      33
+    ],
+    "methods": [
+      "paired_mc",
+      "pccv_full_clip2"
+    ],
+    "budget": 32,
+    "sampling_seeds": [
+      20261028,
+      20261129
+    ],
+    "repetitions": 2,
+    "expected_runs": 216,
+    "baseline": 0,
+    "schedule": "Per case species order is the stored full reference order; identical permutation seed, reverse pairs and calibration masks across models. Pair fold IDs fixed. Store masks, seed, species-order hashes and cached neural values.",
+    "analysis": "Cross-model within each shared sampling replicate, and within-model independent replicate agreement. Common random numbers reduce one confound but do not remove all finite-sample uncertainty. Old 108-case mixed schedule stays separate.",
+    "cache": "For stability only, evaluate the union of all requested masks once per case/model, then replay each method. Record actual distinct neural rows and logical estimator rows separately. Not used as an attribution-time benchmark."
+  },
+  "neural_timing": {
+    "case": "HD-23 / ko04141",
+    "model_seed": 11,
+    "budget": 32,
+    "modes": [
+      "matched_pairs",
+      "fixed_ceiling"
+    ],
+    "methods": [
+      "paired_mc",
+      "pccv_full_clip2",
+      "endpoint_unit_unclipped"
+    ],
+    "repetitions": 5,
+    "warmup": "Two predictor batches before measurements, then a fixed unmeasured method warmup.",
+    "sampling_seeds": [
+      87601,
+      87602,
+      87603,
+      87604,
+      87605
+    ],
+    "batch_size": 32,
+    "torch_threads": 2,
+    "execution": "Serial, after other experiment jobs finish; cyclic method order across repeats. Every coalition re-evaluated, no game cache. Shared reference prediction outside clock.",
+    "cost_parts": "Total method time; game-query wrapper time (network + input/distance work); non-query time; explicit least-squares fit time. Non-query cost is not called pure fitting cost."
+  },
+  "confirm_before_manuscript_text": true,
+  "no_new_model_training": true,
+  "no_new_biological_validation": true,
+  "no_hyperparameter_tuning_on_test_results": true
+}

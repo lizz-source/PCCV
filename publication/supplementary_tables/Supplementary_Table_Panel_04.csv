@@ -1,0 +1,8 @@
+﻿Method,Deletion AUC,Restoration AUC,Normalized difference,Coalition MSE
+Annotation allocation,0.7039,0.4910,1.2652,5.020×10-5
+Abundance allocation,0.7186,0.4859,1.2492,4.564×10-5
+Uniform allocation,0.6589,0.4250,1.0332,3.640×10-5
+Single deletion,0.9133,0.6486,1.9305,1.518×10-3
+Endpoint mean,1.1138,0.5572,0.8556,2.369×10-4
+Permutation sampling,1.4267,0.1854,0.0000,1.424×10-5
+PCCV,1.4280,0.1830,0.0350,1.409×10-5

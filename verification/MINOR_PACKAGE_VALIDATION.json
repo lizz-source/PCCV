@@ -1,0 +1,43 @@
+{
+  "verified_on": "2026-11-30",
+  "passed": true,
+  "verification_target": "Actual complementary code/data/figure archives merged in a new directory.",
+  "commands": [
+    {
+      "arguments": [
+        "scripts/check_release.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "run_revision.py",
+        "--mode",
+        "verify"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "run_minor.py",
+        "verify",
+        "--neural-spotcheck"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "earlier_scope": {
+    "checkpoint_objects": 60,
+    "exact_internal_references": 318,
+    "query_counted_recent_comparison_records": 15972
+  },
+  "minor_scope": {
+    "control_vectors_replayed": 10260,
+    "shared_schedule_vectors_replayed": 216,
+    "independently_recomputed_exact_games": 91,
+    "fresh_forward_spotcheck_rows": 774
+  },
+  "environment_scope": "Existing Windows scientific dependency environment. No new clean-machine installation, full retraining or physical-timing rerun in this package check.",
+  "archive_update_scope": "After numerical verification, the final release adds this receipt, regenerates inventories and updates manuscript reading files. A final payload comparison and integrity check verify that distributed scientific source/data bytes match the numerically checked copy.",
+  "post_run_integrity_passed": true
+}

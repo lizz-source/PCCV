@@ -1,0 +1,11 @@
+﻿Contrast,Design,Mean paired NAE,95% interval,Subjects,Cases
+Full unclipped minus full clipped,Same permutations,-0.00013,"[-0.00040, +0.00007]",15,51
+Endpoint unclipped minus full clipped,Same permutations,-0.00013,"[-0.00040, +0.00007]",15,51
+Endpoint unit clip 2 minus full clipped,Same permutations,-0.00013,"[-0.00039, +0.00007]",15,51
+Endpoint scale clip 2 minus full clipped,Same permutations,-0.00011,"[-0.00050, +0.00023]",15,51
+Endpoint unclipped minus MC,Same permutations,-0.01519,"[-0.02138, -0.00916]",15,51
+Full unclipped minus full clipped,Same ceiling,-0.00013,"[-0.00040, +0.00007]",15,51
+Endpoint unclipped minus full clipped,Same ceiling,-0.00340,"[-0.00475, -0.00210]",15,51
+Endpoint unit clip 2 minus full clipped,Same ceiling,-0.00340,"[-0.00474, -0.00203]",15,51
+Endpoint scale clip 2 minus full clipped,Same ceiling,-0.00344,"[-0.00477, -0.00212]",15,51
+Endpoint unclipped minus MC,Same ceiling,-0.01035,"[-0.01645, -0.00438]",15,51

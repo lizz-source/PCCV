@@ -1,0 +1,237 @@
+{
+  "main_figures": 11,
+  "supplementary_figures": 6,
+  "png_files": [
+    {
+      "file": "publication/figures/Figure_01.png",
+      "size": [
+        6576,
+        4536
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "3abebcf01cd89da805539b776cdba17040398f25fc2908aaee6697e1a9cf9bfd"
+    },
+    {
+      "file": "publication/figures/Figure_02.png",
+      "size": [
+        6069,
+        2949
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "945ea7a34d11769666d320d2658ceef5a3ae52eaf934f3372cdeb9978aeab9d4"
+    },
+    {
+      "file": "publication/figures/Figure_03.png",
+      "size": [
+        6066,
+        2949
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "950ea3efb77bc9067d5106cee4f54735977b76ce1c3b26982f878ce90d958934"
+    },
+    {
+      "file": "publication/figures/Figure_04.png",
+      "size": [
+        6405,
+        2418
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "fd4c6692a0d358b20b675241506fc139ac6dedad1364e1af3521eeee933187f2"
+    },
+    {
+      "file": "publication/figures/Figure_05.png",
+      "size": [
+        6069,
+        4714
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "6bf5cff4483fa817b44ea7ac88d6dbc27228b2f3bd156664bf0cbeae55005dbd"
+    },
+    {
+      "file": "publication/figures/Figure_06.png",
+      "size": [
+        6069,
+        4714
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "0a2beb414adf3eefe3b1af9f3abb398fcd0d721b33c528d91b0617a0e8df7b58"
+    },
+    {
+      "file": "publication/figures/Figure_07.png",
+      "size": [
+        6669,
+        4749
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "543f5356ce90e051e5153af557bfb16d63b7042bd379e92bf90929fb7a80fde9"
+    },
+    {
+      "file": "publication/figures/Figure_08.png",
+      "size": [
+        6345,
+        2418
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "c8f929d4dc11a5a475052b321dd3e1fbe2773bc5658a577e5c8dade817926c59"
+    },
+    {
+      "file": "publication/figures/Figure_09.png",
+      "size": [
+        6525,
+        3340
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "31e65ab1b357197ee62f94e630c6b98b9dcefed5143bbaa8ec599ade198547e0"
+    },
+    {
+      "file": "publication/figures/Figure_10.png",
+      "size": [
+        7269,
+        2949
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "261872a50750ae869896f44f15d051cbb3ccdb2c990f2766ec6cfd3b75be0670"
+    },
+    {
+      "file": "publication/figures/Figure_11.png",
+      "size": [
+        6066,
+        2949
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "2facff94ea9b2a3bb52eb6bdc35ce20bfd625f4da11cd338abe80287d75eed30"
+    },
+    {
+      "file": "publication/figures/Supplementary_Figure_S1.png",
+      "size": [
+        6523,
+        3765
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "c60c5d1a58e8565bc8934aa3e817c4535eb829a18461b1a882a28d1f41707516"
+    },
+    {
+      "file": "publication/supplementary_figures/Figure_S2.png",
+      "size": [
+        5657,
+        4088
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "fc5e928478506ae1de6b00d761d24fba33a428b77e884e28e3e47adaee01b0e8"
+    },
+    {
+      "file": "publication/supplementary_figures/Figure_S3.png",
+      "size": [
+        5545,
+        2764
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "96f7bdf0d14df4361943aaab9c41d47c0211bf702d491ea5601c2e8fb47df03a"
+    },
+    {
+      "file": "publication/supplementary_figures/Figure_S4.png",
+      "size": [
+        5667,
+        2719
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "c142b78a0810f834e8e733543591b53875085fa585abe731e6a85981cd034a21"
+    },
+    {
+      "file": "publication/supplementary_figures/Figure_S5.png",
+      "size": [
+        4708,
+        2729
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "e364d14e09ce33d2655ab51ea3a8bbbea06e29d3de32c8d6143201f499e17f5f"
+    },
+    {
+      "file": "publication/supplementary_figures/Figure_S6.png",
+      "size": [
+        5548,
+        2609
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "sha256": "bf0fb05c41e23acbffd8f54e015b8295c21b2f14d1373460def11ca5241597c7"
+    }
+  ],
+  "captions": [
+    {
+      "figure": "S1",
+      "caption": "Figure S1. Exploratory PCCV carrier profiles in the highest validation response pathway. Rows are the fourteen largest mean absolute carrier scores; columns are the preselected held-out communities. Each column normalizes over the displayed absolute scores, rather than the full carrier set. Blue values are negative contributions. The display describes a predictor and does not identify a validated ecological keystone list."
+    },
+    {
+      "figure": "S2",
+      "caption": "Figure S2. Fixed query ceilings in forty twelve-carrier controlled games, ten mechanism seeds per family and five sampling repetitions per game. Original PCCV uses M-4 permutations; endpoint-only cubic control uses M-2 after charging 2m+1 endpoint rows. Each point is the median of game-mean normalized absolute attribution errors (NAE). MC denotes reverse-paired Monte Carlo sampling. The endpoint control omits fitting and coefficient clipping. Error axes are logarithmic; no uniform advantage follows across mechanisms."
+    },
+    {
+      "figure": "S3",
+      "caption": "Figure S3. Original and endpoint-only cubic control in 51 exact twelve-carrier real conditional games. Each point averages five repetitions. Left fixes 28 residual permutations; right fixes the 416-row ceiling and permits 28 versus 30 permutations. Medians are descriptive case summaries; paired inference averages within fifteen verified subjects. These five-repeat diagnostics are separate from the main twenty-repeat accuracy audit."
+    },
+    {
+      "figure": "S4",
+      "caption": "Figure S4. Matched-schedule stability in eighteen complete contexts, three frozen annotation models and two common sampling plans at budget 32. Across-model metrics average model-pair comparisons under the same plan; within-model metrics compare independent plans. Dots are context means. Boxes show quartiles and medians, with 1.5-interquartile-range whiskers. The historical 108-case mixed-schedule comparison remains separate."
+    },
+    {
+      "figure": "S5",
+      "caption": "Figure S5. PCCV-minus-MC error differences against the approximate 2,048-permutation mean and its two independent 1,024-permutation halves. Positive differences favor MC. Points and intervals use fifteen verified subject units after averaging five repetitions per case. The three references are sensitivity choices for one experiment, and half-reference disagreement is not an exact-truth error bound."
+    },
+    {
+      "figure": "S6",
+      "caption": "Figure S6. Counterbalanced physical timing in HD-23/ko04141 with 85 carriers, batch size 32, two CPU threads and six measured repeats. Left shows median total time and interquartile range at the fixed query ceiling, with actual row counts. Right separates all non-query work from least-squares fitting. The instrumented comparison omits diagnostic standard-error computation uniformly and uses no game-value cache. The initial five-repeat series and earlier complete-API timing remain available separately."
+    }
+  ],
+  "archive_paths": "Repository-relative paths; extract with code and data."
+}

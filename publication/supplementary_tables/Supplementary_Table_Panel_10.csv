@@ -1,0 +1,5 @@
+﻿Target,Budget,Cases,PCCV minus MC,95% interval
+8-carrier conditional,16,216,-0.00698,"[-0.00940, -0.00454]"
+12-carrier conditional,32,51,-0.00849,"[-0.01370, -0.00350]"
+14-carrier conditional,32,51,-0.00491,"[-0.00774, -0.00217]"
+Complete carrier game,32,18,0.00430,"[0.00127, 0.00741]"

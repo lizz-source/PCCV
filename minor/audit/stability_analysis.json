@@ -1,0 +1,12 @@
+{
+  "runs": 216,
+  "case_metric_rows": 972,
+  "case_pair_means": 648,
+  "contexts": 18,
+  "models": 3,
+  "shared_sampling_repetitions": 2,
+  "verified_subjects": 15,
+  "topk": "Signed scores descending; exact ties broken by species ID lexical order.",
+  "sampling_repetitions_not_independent_contexts": true,
+  "old108_case_mixed_schedule_not_pooled_with_new18": true
+}

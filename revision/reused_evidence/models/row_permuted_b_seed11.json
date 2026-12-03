@@ -1,0 +1,13 @@
+{
+  "representation": "row_permuted_b",
+  "seed": 11,
+  "epochs": 34,
+  "selected_epoch": 26,
+  "validation_bc": 0.4150403267982918,
+  "test_bc": 0.41382340360646963,
+  "test_jsd": 0.1487467975623306,
+  "test_mean_absent_mass": 0.0007714219487187903,
+  "seconds": 459.3269713000045,
+  "checkpoint_sha256": "5c904caaf8c761fd1d6900dc3b20e099f6af32061e05e1b451f067cba911af0f",
+  "row_permutation_seed": 2027
+}

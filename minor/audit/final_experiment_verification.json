@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "foundation_files": 131,
+  "control_run_records": 10260,
+  "control_case_vectors_replayed": 10260,
+  "max_control_replay_difference": 0.0,
+  "exact_truth_games_independently_recomputed": 91,
+  "max_independent_truth_difference": 7.902504892869436e-11,
+  "shared_schedule_vectors_replayed": 216,
+  "max_common_schedule_replay_difference": 0.0,
+  "same_species_and_permutation_schedule_across_models_verified": true,
+  "max_control_efficiency_error": 6.661338147750939e-16,
+  "max_control_null_mass": 2.0625904117979854e-15,
+  "physical_timing_rows_verified": 66,
+  "protocol_and_source_hashes_match": true
+}

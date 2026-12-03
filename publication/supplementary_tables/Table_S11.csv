@@ -1,0 +1,7 @@
+﻿Design / estimator,Queried rows,Total (s),Query wrapper (s),Non-query (ms),LS fit (ms)
+Same ceiling / MC,2752,1.8225,1.8182,3.763,0.000
+Same ceiling / Full PCCV,2587,1.7003,1.6935,6.718,1.180
+Same ceiling / Endpoint cubic,2751,1.8102,1.8058,4.418,0.000
+Same permutations / MC,2408,1.6028,1.5986,3.163,0.000
+Same permutations / Full PCCV,2587,1.6978,1.6909,6.811,1.185
+Same permutations / Endpoint cubic,2579,1.7073,1.7032,4.175,0.000

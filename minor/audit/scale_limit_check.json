@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "scales": [
+    0.0,
+    1e-16,
+    1e-12,
+    1e-08,
+    1.0,
+    -1.0
+  ],
+  "purpose": "Demonstrate that floating-point cancellation and the fixed 1e-30 variance stabilizer limit literal scale invariance at zero/near-zero scales. No thresholds or algorithms are tuned from these rows.",
+  "clipped_mapping_abs_difference_max": 1.1102230246251565e-16,
+  "nondegenerate_unit_scale_parity_verified": true
+}

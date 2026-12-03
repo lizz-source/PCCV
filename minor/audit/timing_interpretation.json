@@ -1,0 +1,9 @@
+{
+  "instrumented_equivalent_implementation": true,
+  "original_pccv_point_parity_verified": true,
+  "diagnostic_standard_error_computation_omitted_uniformly_from_instrumented_methods": true,
+  "query_wrapper_time_includes": "Neural forward, tensor/input construction, distance and returned-array conversion.",
+  "nonquery_time_includes": "Mask generation, endpoint processing, least-squares fitting where used, proxy evaluation and cross-fit correction; not pure fit time.",
+  "published_serial_timing_table_unchanged": true,
+  "current_timing_case_only": "HD-23 / ko04141, 85 carriers; not multi-case runtime generalization."
+}

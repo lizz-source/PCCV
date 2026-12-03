@@ -1,0 +1,6 @@
+﻿Design,Training,Validation,Test,Interpretation
+Resource-internal,"2,025",434,435,Sample split; 34 verified subjects cross partitions
+AsnicarF_2021 holdout,"1,792",321,544,AsnicarF_2021 held out; subject disjoint training and validation
+LifeLinesDeep_2016 holdout,"1,846",312,499,Subject-disjoint split; annotation and identity models
+ZeeviD_2015 holdout,"1,919",347,391,Subject-disjoint split; annotation and identity models
+Strict design exclusions,–,–,237 excluded,117 unmatched and 120 ambiguous identifiers

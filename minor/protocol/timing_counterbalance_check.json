@@ -1,0 +1,23 @@
+{
+  "reason": "The first serial series showed chronological drift in game-query times; confirm with balanced method positions and alternating mode order. No first-series rows are replaced.",
+  "repetitions": 6,
+  "sampling_seeds": [
+    88601,
+    88602,
+    88603,
+    88604,
+    88605,
+    88606
+  ],
+  "methods": [
+    "paired_mc",
+    "pccv_full_clip2",
+    "endpoint_unit_unclipped"
+  ],
+  "modes": [
+    "matched_pairs",
+    "fixed_ceiling"
+  ],
+  "frozen_before_sensitivity_series": true,
+  "not_estimator_parameter_tuning": true
+}

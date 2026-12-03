@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-26",
+  "editorial_only_update": true,
+  "numerical_sources_and_archived_results_unchanged": true,
+  "accepted_marked_and_clean_content_equal": true,
+  "main_native_math_objects_checked": 103,
+  "supplement_native_math_objects_checked": 86,
+  "references_checked": 36,
+  "citation_numbers_and_first_occurrence_order_valid": true,
+  "reference_24_pages": "24027–24058",
+  "display_table_snapshots": 23,
+  "changed_display_table_files": [
+    "publication/manuscript_tables/Table_02.csv"
+  ],
+  "assistance_disclosure": "Methods Section 2.8 and Acknowledgments"
+}

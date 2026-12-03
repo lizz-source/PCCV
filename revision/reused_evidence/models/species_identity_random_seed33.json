@@ -1,0 +1,15 @@
+{
+  "representation": "species_identity_random",
+  "seed": 33,
+  "epochs": 25,
+  "selected_epoch": 17,
+  "validation_bc": 0.40929273086758805,
+  "test_bc": 0.4107805192984384,
+  "test_jsd": 0.1469635164771957,
+  "test_mean_absent_mass": 0.0009458338339671215,
+  "seconds": 508.5520205999492,
+  "checkpoint_sha256": "05f0654f10a96e382e6dd452766e9c7a85573d4c2f70c3e1b32e140261c2c581",
+  "lognormal_log_mean": 6.059298827945585,
+  "lognormal_log_sd": 0.4661529382770258,
+  "note": "independent draw per species-pathway cell; identity only, no content"
+}

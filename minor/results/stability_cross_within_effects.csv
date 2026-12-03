@@ -1,0 +1,13 @@
+﻿method,k,metric,contrast,verified_subjects,mean_paired_difference,ci_low,ci_high
+paired_mc,5,spearman,cross_model_minus_within_model,15,-0.29635315647511884,-0.4309369896533362,-0.18469870476149122
+paired_mc,5,jaccard,cross_model_minus_within_model,15,-0.359347442680776,-0.4727524250440918,-0.24581018518518516
+paired_mc,10,spearman,cross_model_minus_within_model,15,-0.29635315647511884,-0.427298101607901,-0.18326784678877475
+paired_mc,10,jaccard,cross_model_minus_within_model,15,-0.365316746663496,-0.44126084935875964,-0.2889373040959729
+paired_mc,20,spearman,cross_model_minus_within_model,15,-0.29635315647511884,-0.4265016191121095,-0.18389849859163548
+paired_mc,20,jaccard,cross_model_minus_within_model,15,-0.2748640879802281,-0.3561900727841257,-0.1903088334430393
+pccv_full_clip2,5,spearman,cross_model_minus_within_model,15,-0.29760019039253305,-0.4238616327051481,-0.18572464807031214
+pccv_full_clip2,5,jaccard,cross_model_minus_within_model,15,-0.35762786596119933,-0.4815266754850087,-0.23597663139329805
+pccv_full_clip2,10,spearman,cross_model_minus_within_model,15,-0.29760019039253305,-0.4263290436142466,-0.18526718121087846
+pccv_full_clip2,10,jaccard,cross_model_minus_within_model,15,-0.3521256530802455,-0.4327821716037661,-0.2726834247957829
+pccv_full_clip2,20,spearman,cross_model_minus_within_model,15,-0.29760019039253305,-0.4273593693062513,-0.18587198495539808
+pccv_full_clip2,20,jaccard,cross_model_minus_within_model,15,-0.27335303470827627,-0.35264942800246707,-0.1956202887913521

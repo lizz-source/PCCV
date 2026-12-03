@@ -1,0 +1,22 @@
+﻿Check,Observed value,Criterion or scope
+Dense versus sparse maximum probability error,3.159 × 10⁻⁶,Below 1 × 10⁻⁵
+Permutation equivariance maximum error,1.937 × 10⁻⁷,Below 1 × 10⁻⁵
+Float64 gradient maximum error,1.818 × 10⁻¹⁵,Below 1 × 10⁻⁹
+Exact Shapley versus all permutations,5.551 × 10⁻¹⁶,Below 1 × 10⁻¹²
+Controlled exact efficiency error,1.110 × 10⁻¹⁶,Below 1 × 10⁻¹⁰
+Controlled exact null attribution,0.0,Zero
+Zero-endpoint higher-order null error,9.252 × 10⁻¹⁸,Below 1 × 10⁻¹²
+Exhaustive KernelSHAP error,9.556 × 10⁻¹⁰,Below 1 × 10⁻⁷
+PolySHAP implementation check,2.665 × 10⁻¹⁵,Below 1 × 10⁻⁸
+Separate training replay weight difference,0,Same seed and CPU environment
+Separate training replay test metric difference,0,Saved per-sample metric equality
+Sixty-community maximum probability error,2.98 × 10⁻⁶,Same parameters; sixty richness-spanning communities
+Strict checkpoint reloads,60 passed,40 controlled and 20 composition checkpoints
+Internal exact references independently recomputed,318 passed,Maximum difference below 10⁻¹⁰
+Centered cubic-vector identity,4.15 × 10⁻¹⁶,400 numerical checks
+Final estimator reduction identity,1.69 × 10⁻¹⁶,400 numerical checks
+Alternative-baseline known-null maximum estimate,2.43 × 10⁻⁸,Floating-point tolerance; zero and positive references
+Recent-method run records,"15,972",178 comparison cases; no failed or over-ceiling records
+Common coordinate re-encoding discrepancy,1.79 × 10⁻⁷,Corresponding first-layer weight permutation
+Independent complete-reference disagreement,0.02540,"Median normalized difference between 1,024-permutation halves"
+Clean-machine full rerun,Not performed,Current-environment numerical verification; installation is a separate check

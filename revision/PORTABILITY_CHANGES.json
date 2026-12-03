@@ -1,0 +1,101 @@
+[
+  {
+    "file": "revision\\src\\boot.py",
+    "before_sha256": "7e54d1a55363eddb6a4dc3902732bfd8781d97c5b8edf90c979adcf7920e1f47",
+    "after_sha256": "2502113f9a4061d3bce57c3d8340ddecdbeab582dec0c169169e66c43a9a786c",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "revision\\src\\boot.py",
+    "before_sha256": "2502113f9a4061d3bce57c3d8340ddecdbeab582dec0c169169e66c43a9a786c",
+    "after_sha256": "a33bcca4e4c74d1a78bde94cdad513ad2785e1d182b509ce9b5a8ef6a98fd459",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "revision\\src\\boot.py",
+    "before_sha256": "a33bcca4e4c74d1a78bde94cdad513ad2785e1d182b509ce9b5a8ef6a98fd459",
+    "after_sha256": "0ad58b501042fad0ad25e31fb1b1d5c564da6adb87864cc035193d335aa137b2",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "revision\\initial_scripts\\_boot.py",
+    "before_sha256": "f6867e1bee1a9f697d0d90a8ed2dbb920e88366e6645322b265f93a7875996c7",
+    "after_sha256": "427aa882de2e0d56f5fe83a631367fbb42320fc9586fd1ca8b374fce32b76bae",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "revision\\initial_scripts\\_boot.py",
+    "before_sha256": "427aa882de2e0d56f5fe83a631367fbb42320fc9586fd1ca8b374fce32b76bae",
+    "after_sha256": "f72914b4a2892f7846293b9e34bb7d5a32a6b869c74331e08da33202623429b7",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "revision\\historical_scripts\\_boot.py",
+    "before_sha256": "f6867e1bee1a9f697d0d90a8ed2dbb920e88366e6645322b265f93a7875996c7",
+    "after_sha256": "427aa882de2e0d56f5fe83a631367fbb42320fc9586fd1ca8b374fce32b76bae",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "revision\\historical_scripts\\_boot.py",
+    "before_sha256": "427aa882de2e0d56f5fe83a631367fbb42320fc9586fd1ca8b374fce32b76bae",
+    "after_sha256": "f72914b4a2892f7846293b9e34bb7d5a32a6b869c74331e08da33202623429b7",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "revision\\initial_scripts\\a1_train_representations.py",
+    "before_sha256": "831a723c4dce5ff024f8848dd89f78b58333031c68fb2b24defcccad9a9fb430",
+    "after_sha256": "025d7144cc6abd67e3a424fa73593418b9c3e33c76eb052f1b7db25fd96ad130",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "revision\\initial_scripts\\a1_train_representations.py",
+    "before_sha256": "025d7144cc6abd67e3a424fa73593418b9c3e33c76eb052f1b7db25fd96ad130",
+    "after_sha256": "0a27a910e3c9609fe2e254b47b9f6c6facecc03e425eaf71816e831e2a54c03d",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "publication\\revision\\prepare_writing_assets.py",
+    "before_sha256": "23ab4a1b24347d2e48a995de2ee748abf74a700249a6220bf1f2500b96fa39d5",
+    "after_sha256": "bfcf2dde07344f21a873c9d1998fe5a14aca65534f1ab04afb4d700206a86352",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "publication\\revision\\prepare_writing_assets.py",
+    "before_sha256": "bfcf2dde07344f21a873c9d1998fe5a14aca65534f1ab04afb4d700206a86352",
+    "after_sha256": "1fdddc5b5349942af712ff9c931fafa609b09100f8e9f934f91752ae8b760af3",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "publication\\revision\\build_writing_figures.py",
+    "before_sha256": "eff312bfa17c7d57b9bbd12646e0d5b552503f08ad6639bf215f59757b94c20a",
+    "after_sha256": "7d3a8988b3ad80ce16ee1ebe8cff422e4b59d276d02bdfae8d843ff3435b4635",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "publication\\revision\\build_writing_figures.py",
+    "before_sha256": "7d3a8988b3ad80ce16ee1ebe8cff422e4b59d276d02bdfae8d843ff3435b4635",
+    "after_sha256": "beedaa7af81bd89adffdfe92e2ee296de79d9c1fde0166423ac9476a79c12367",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "publication\\revision\\prepare_writing_assets.py",
+    "before_sha256": "1fdddc5b5349942af712ff9c931fafa609b09100f8e9f934f91752ae8b760af3",
+    "after_sha256": "382cc05246a9e24c86c9b148ea5a45d7faa69a921bc63501528a95f9f4156618",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "publication\\revision\\prepare_writing_assets.py",
+    "before_sha256": "382cc05246a9e24c86c9b148ea5a45d7faa69a921bc63501528a95f9f4156618",
+    "after_sha256": "e103d5a258bfc472ef3ead8ef08e9dabb13d8e46ffb30471ab9f0eaadaf85493",
+    "purpose": "Portable file locations and setup; no numerical algorithm change"
+  },
+  {
+    "file": "revision/src/download_external.py",
+    "purpose": "Removed workstation-specific compiler fallback; require a compatible compiler on PATH"
+  },
+  {
+    "file": "publication/revision/prepare_writing_assets.py",
+    "after_sha256": "7de90fa2a0cc3e0ec84bc482396124c183ed749d05b89883fafdec5fb898df1e",
+    "purpose": "Use retained base framework SVG drawing code instead of the workstation-only manuscript_20261028_v4 path"
+  }
+]

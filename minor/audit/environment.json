@@ -1,0 +1,27 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "numpy": {
+      "version": "2.3.5",
+      "source": "E:\\小论文\\期刊投稿\\正式上交文件\\Computers\\rebuild_20261027\\vendor\\numpy\\__init__.py"
+    },
+    "scipy": {
+      "version": "1.16.3",
+      "source": "E:\\小论文\\期刊投稿\\正式上交文件\\Computers\\rebuild_20261027\\vendor\\scipy\\__init__.py"
+    },
+    "pandas": {
+      "version": "3.0.1",
+      "source": "C:\\Users\\1\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\site-packages\\pandas\\__init__.py"
+    },
+    "matplotlib": {
+      "version": "3.10.7",
+      "source": "E:\\小论文\\期刊投稿\\正式上交文件\\Computers\\rebuild_20261027\\vendor\\matplotlib\\__init__.py"
+    },
+    "torch": {
+      "version": "2.5.1+cpu",
+      "source": "E:\\小论文\\期刊投稿\\正式上交文件\\Computers\\rebuild_20261027\\vendor\\torch\\__init__.py"
+    }
+  },
+  "installation_scope": "Existing Windows scientific environment, not a new clean installation."
+}

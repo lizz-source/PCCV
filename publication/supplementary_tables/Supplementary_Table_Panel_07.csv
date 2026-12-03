@@ -1,0 +1,7 @@
+﻿Method,Seed pair,Cases,Rank correlation,Top-five Jaccard
+Paired MC,11 / 22,108,0.8023,0.4286
+Paired MC,11 / 33,108,0.8098,0.4286
+Paired MC,22 / 33,108,0.7862,0.4286
+PCCV,11 / 22,108,0.8085,0.4286
+PCCV,11 / 33,108,0.8128,0.4286
+PCCV,22 / 33,108,0.7826,0.4286

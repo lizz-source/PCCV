@@ -1,0 +1,80 @@
+{
+  "authoritative_manuscript_unchanged": true,
+  "exact_files": 318,
+  "full_files": 18,
+  "full_recent_files": 18,
+  "main_estimator_comparisons": 15972,
+  "model_reload_records": 60,
+  "exact_references_verified": 318,
+  "python_sources_compile": true,
+  "reviewer_evidence_items": 22,
+  "figures": [
+    {
+      "name": "component_ablation_corrected.png",
+      "pixels": [
+        3334,
+        2134
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "name": "compression_scaling.png",
+      "pixels": [
+        3034,
+        1234
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "name": "controlled_recent_methods.png",
+      "pixels": [
+        3034,
+        2126
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "name": "full_game_recent_methods.png",
+      "pixels": [
+        3034,
+        1234
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "name": "real_exact_recent_methods.png",
+      "pixels": [
+        3633,
+        1234
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "name": "representation_and_baseline_stability.png",
+      "pixels": [
+        3034,
+        1234
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ],
+  "scope": "Pre-writing evidence. No edited manuscript or response letter."
+}

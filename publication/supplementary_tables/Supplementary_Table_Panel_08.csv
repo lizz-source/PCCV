@@ -1,0 +1,7 @@
+﻿Comparison,Cases,Median rank correlation
+Jensen–Shannon game,18,0.9444
+Output parameter permutation,6,0.6068
+Positive feature median baseline,18,0.6549
+Endpoint seed 11 versus 22,108,0.9040
+Endpoint seed 11 versus 33,108,0.9032
+Endpoint seed 22 versus 33,108,0.8941

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "cases": 2,
+  "model_contexts": 6,
+  "fresh_model_rows": 774,
+  "max_value_difference": 4.842877388000488e-08,
+  "tolerance": 1e-06,
+  "new_training": false,
+  "scope": "New forward evaluation of 128 spaced coalitions per case/model; checks preserved cache against strict frozen model reload."
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "revision/src/finish.py",
+    "sha256": "93c5c7155ff7adb5d109e449622c357ef4bc5162fc4985f17dbd13e65a8991af",
+    "reason": "Internal writing/handoff helper; not a portable computational stage"
+  },
+  {
+    "file": "revision/src/build_report.py",
+    "sha256": "f74eb64c06c158f0381c5d62fa00088815d6a957648ad0ab23e5c7d73a87035b",
+    "reason": "Internal writing/handoff helper; not a portable computational stage"
+  },
+  {
+    "file": "revision/src/final_check.py",
+    "sha256": "a0fcb4c873cbc21f3aa9d1f3927250feb6cd3df39e6b616824b9f81a78df9b5f",
+    "reason": "Internal writing/handoff helper; not a portable computational stage"
+  },
+  {
+    "file": "revision/src/package_evidence.py",
+    "sha256": "12b58fb9343e0f840b36c7917a709d1b137a85b5cf46707f629fd476f710ff36",
+    "reason": "Internal writing/handoff helper; not a portable computational stage"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "exact_cubic_recovery": true,
+  "original_clipped_pccv_parity_max_error": 8.326672684688674e-17,
+  "mc_parity": true,
+  "query_ceiling_invariants": true,
+  "efficiency_and_nulls": true,
+  "zero_endpoint_and_interior_response": true,
+  "nondegenerate_scale_invariance_and_zero_game": true
+}

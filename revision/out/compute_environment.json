@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.5.1+cpu",
+  "numpy": "2.3.5",
+  "cpu": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "threads": 2,
+  "logical_cores": 8,
+  "timing_policy": "serial after other experiment processes finish; warmup and five medians for single queries; three repetitions for end-to-end; identical batch size 4"
+}

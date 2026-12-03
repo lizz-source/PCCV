@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "cases": 18,
+  "runs": 216,
+  "new_training": false,
+  "model_forward_rows_including_shared_references": 289116,
+  "cached_query_values_preserved": true,
+  "not_a_runtime_benchmark": true
+}

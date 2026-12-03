@@ -1,0 +1,50 @@
+{
+  "prepared_date": "2026-11-26",
+  "artwork": "Original submission white/blue-gray three-column layout, updated with the image editing tool; workflow and rank-shift example retained.",
+  "image_assistance": "OpenAI image editing tool, accessed 26 November 2026. Numerical labels checked against archived results.",
+  "export": "PNG is the frozen graphical asset. SVG and PDF contain that raster; they are not editable vector artwork. No inference, fitting or image-generation API call is needed for offline export.",
+  "pixels": [
+    1758,
+    895
+  ],
+  "png_dpi": 600,
+  "png_sha256": "3ad9c892d9b65ecf0a2b30c1a91c75846d4a8fbfec2fdcfbb574d4184bd71633",
+  "speedup": {
+    "display": "23.30x",
+    "communities": 60,
+    "source": "revision/out/compression_60_current.csv"
+  },
+  "error_comparison": {
+    "cases": 51,
+    "carriers": 12,
+    "nominal_budget": 32,
+    "reference": "Exact conditional Shapley values, other carriers fixed",
+    "metric": "Median case-mean normalized absolute error",
+    "repetitions": 20,
+    "display_labels": {
+      "Allocation": "1.2219",
+      "MC": "0.0812",
+      "PCCV": "0.0762"
+    },
+    "unrounded": {
+      "Allocation": "1.22186",
+      "MC": "0.08116",
+      "PCCV": "0.07624"
+    },
+    "source": "publication/manuscript_tables/Table_07.csv"
+  },
+  "rank_example": {
+    "sample": "CM.29_WGS",
+    "pathway": "ko02020",
+    "carriers": 78,
+    "Ruminococcus_gnavus": [
+      1,
+      53
+    ],
+    "Desulfovibrio_piger": [
+      17,
+      1
+    ]
+  },
+  "calibration_curve": "Schematic; not an empirical fit plot."
+}

@@ -1,0 +1,21 @@
+﻿Design and representation,Seed,Epochs,Selected,Validation BC,Test BC,Test JSD
+Annotation,11,28,20,0.4110,0.4105,0.1448
+Annotation,22,44,36,0.4114,0.4020,0.1416
+Annotation,33,37,29,0.4082,0.4029,0.1421
+Row permutation 1729,11,28,20,0.4187,0.4137,0.1472
+Row permutation 1729,22,26,18,0.4205,0.4148,0.1479
+Row permutation 1729,33,37,29,0.4150,0.4099,0.1471
+AsnicarF_2021 annotation,11,27,19,0.4167,0.3786,0.1219
+Random identity,11,28,20,0.4109,0.4080,0.1457
+Random identity,22,26,18,0.4113,0.4098,0.1456
+Random identity,33,25,17,0.4093,0.4108,0.1470
+Row permutation 2027,11,34,26,0.4150,0.4138,0.1487
+Row permutation 2027,22,44,36,0.4123,0.4088,0.1458
+Row permutation 2027,33,36,28,0.4145,0.4120,0.1476
+Column permutation diagnostic,11,44,36,0.4101,0.4049,0.1440
+Column permutation diagnostic,22,44,36,0.4077,0.4062,0.1434
+Column permutation diagnostic,33,24,16,0.4120,0.4071,0.1428
+LifeLinesDeep_2016 annotation,11,36,28,0.4118,0.3882,0.1349
+LifeLinesDeep_2016 identity,11,26,18,0.4203,0.3905,0.1351
+ZeeviD_2015 annotation,11,36,28,0.4091,0.4407,0.1644
+ZeeviD_2015 identity,11,27,19,0.4191,0.4430,0.1663

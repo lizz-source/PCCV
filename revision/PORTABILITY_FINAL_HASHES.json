@@ -1,0 +1,13 @@
+{
+  "scope": "Location/bootstrap, setup and orchestration only; original estimator and prediction calculations are retained.",
+  "files": {
+    "revision/src/boot.py": "0ad58b501042fad0ad25e31fb1b1d5c564da6adb87864cc035193d335aa137b2",
+    "revision/src/download_external.py": "2c3bc01ad2c6d53ab3d32674038508470956656ee44db8074d8259f047aa4a89",
+    "revision/initial_scripts/_boot.py": "263b69c651d116b9fb757484de48074c3a6d566b0e62f9dfb02518f7e291676f",
+    "publication/revision/prepare_writing_assets.py": "7de90fa2a0cc3e0ec84bc482396124c183ed749d05b89883fafdec5fb898df1e",
+    "publication/revision/build_writing_figures.py": "beedaa7af81bd89adffdfe92e2ee296de79d9c1fde0166423ac9476a79c12367",
+    "run_revision.py": "3802ba6519abfd24725ce1add77d5969b074c3e32a75179d7feb0162926dc57a",
+    "publication/publication_figures.py": "cdfdef9f57e2e802d5185f7db5e27a12801e07578be3cd205b286d42950abb9b",
+    "scripts/check_release.py": "23a87302af746f57b74cb575a9d2ab9e2f73fc3dbea13f952247d1d94b14805a"
+  }
+}

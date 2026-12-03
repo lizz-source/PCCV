@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "cases": 91,
+  "controlled_cases": 40,
+  "real_cases": 51,
+  "records": 10260,
+  "primary_methods": 5,
+  "prespecified_secondary_methods": 1,
+  "modes": 2,
+  "repetitions": 5,
+  "reference": "Exact 4096-coalition game per case.",
+  "timing_records_in_this_file": "Lookup diagnostic only; not neural attribution timing."
+}

@@ -1,0 +1,5 @@
+﻿Estimator,Comparison,Contexts,Median Spearman,Median top-5 Jaccard
+MC,"Across models, common plan",18,0.7303,0.3657
+MC,"Within model, independent plans",18,0.9715,0.7778
+PCCV,"Across models, common plan",18,0.7218,0.3492
+PCCV,"Within model, independent plans",18,0.9706,0.7778

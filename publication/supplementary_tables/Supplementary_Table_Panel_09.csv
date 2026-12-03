@@ -1,0 +1,7 @@
+﻿Comparison,Metric,Mean difference,95% interval
+Permutation minus Allocation,Deletion,0.7228,"[0.5819, 0.9146]"
+Permutation minus Allocation,Restoration,-0.3056,"[-0.4509, -0.1836]"
+PCCV minus Allocation,Deletion,0.7241,"[0.5828, 0.9120]"
+PCCV minus Allocation,Restoration,-0.3080,"[-0.4613, -0.1838]"
+PCCV minus Permutation,Deletion,0.0013,"[-0.0026, 0.0059]"
+PCCV minus Permutation,Restoration,-0.0024,"[-0.0096, 0.0034]"
